@@ -1,0 +1,6 @@
+# macOS system files
+.DS_Store
+
+# build/run temporary files
+notes/BUILD_LOCK
+

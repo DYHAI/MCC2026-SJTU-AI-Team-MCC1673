@@ -1,0 +1,2597 @@
+
+ Model Input Parameters:  ROMS/TOMS version 3.7  
+                          Thursday - August 13, 2026 - 10:55:45 AM
+ -----------------------------------------------------------------------------
+
+ BohaiSea-YellowSea-EastChinaSea(1/24 degree) simulations
+
+ Operating system : Linux
+ CPU/hardware     : x86_64
+ Compiler system  : ifort
+ Compiler command : /opt/hpc/software/mpi/hpcx/v2.7.4/intel-2017.5.239/bin/mpif90
+ Compiler flags   : -fp-model precise -O3 -unroll=0 -qno-opt-dynamic-align -falign-loops=32 -qopt-calloc   -free -free
+
+ Input Script  : 
+
+ SVN Root URL  : https://www.myroms.org/svn/src/trunk
+ SVN Revision  : Unversioned directory
+
+ Local Root    : /public/home/pengwenlei/DYH_program/SJTU_MCC2026_final/ROMS_opt_v468
+ Header Dir    : /public/home/pengwenlei/DYH_program/SJTU_MCC2026_final/ROMS_opt_v468/ROMS/Include
+ Header file   : bye24bio15.h
+ Analytical Dir: /public/home/pengwenlei/DYH_program/SJTU_MCC2026_final/ROMS_opt_v468/ROMS/Functionals
+
+ Resolution, Grid 01: 0359x0326x034,  Parallel Nodes:  64,  Tiling: 008x008
+
+
+ Physical Parameters, Grid: 01
+ =============================
+
+         20  ntimes            Number of timesteps for 3-D equations.
+    100.000  dt                Timestep size (s) for 3-D equations.
+         30  ndtfast           Number of timesteps for 2-D equations between
+                                 each 3D timestep.
+          1  ERstr             Starting ensemble/perturbation run number.
+          1  ERend             Ending ensemble/perturbation run number.
+          0  nrrec             Number of restart records to read from disk.
+          T  LcycleRST         Switch to recycle time-records in restart file.
+          0  nRST              Number of timesteps between the writing of data
+                                 into restart fields.
+         10  ninfo             Number of timesteps between print of information
+                                 to standard output.
+          T  ldefout           Switch to create a new output NetCDF file(s).
+     999999  nHIS              Number of timesteps between the writing fields
+                                 into history file.
+          0  nQCK              Number of timesteps between the writing fields
+                                 into quicksave file.
+          1  ntsAVG            Starting timestep for the accumulation of output
+                                 time-averaged data.
+         10  nAVG              Number of timesteps between the writing of
+                                 time-averaged data into averages file.
+        864  ndefAVG           Number of timesteps between creation of new
+                                 time-averaged file.
+ 0.0000E+00  nl_tnu4(01)       NLM Horizontal, biharmonic mixing coefficient
+                                 (m4/s) for tracer 01: temp
+ 0.0000E+00  nl_tnu4(02)       NLM Horizontal, biharmonic mixing coefficient
+                                 (m4/s) for tracer 02: salt
+ 2.0000E+01  nl_visc2          NLM Horizontal, harmonic mixing coefficient
+                                 (m2/s) for momentum.
+          F  LuvSponge         Turning OFF sponge on horizontal momentum.
+          F  LtracerSponge(01) Turning OFF sponge on tracer 01: temp
+          F  LtracerSponge(02) Turning OFF sponge on tracer 02: salt
+ 1.0000E-06  Akt_bak(01)       Background vertical mixing coefficient (m2/s)
+                                 for tracer 01: temp
+ 1.0000E-06  Akt_bak(02)       Background vertical mixing coefficient (m2/s)
+                                 for tracer 02: salt
+ 1.0000E-05  Akv_bak           Background vertical mixing coefficient (m2/s)
+                                 for momentum.
+ 5.0000E-06  Akk_bak           Background vertical mixing coefficient (m2/s)
+                                 for turbulent energy.
+ 5.0000E-06  Akp_bak           Background vertical mixing coefficient (m2/s)
+                                 for turbulent generic statistical field.
+      0.000  gls_p             GLS stability exponent.
+      1.000  gls_m             GLS turbulent kinetic energy exponent.
+      1.000  gls_n             GLS turbulent length scale exponent.
+ 5.0000E-06  gls_Kmin          GLS minimum value of turbulent kinetic energy.
+ 5.0000E-06  gls_Pmin          GLS minimum value of dissipation.
+ 5.5440E-01  gls_cmu0          GLS stability coefficient.
+ 9.0000E-01  gls_c1            GLS shear production coefficient.
+ 5.2000E-01  gls_c2            GLS dissipation coefficient.
+ 2.5000E+00  gls_c3m           GLS stable buoyancy production coefficient.
+ 1.0000E+00  gls_c3p           GLS unstable buoyancy production coefficient.
+ 1.9600E+00  gls_sigk          GLS constant Schmidt number for TKE.
+ 1.9600E+00  gls_sigp          GLS constant Schmidt number for PSI.
+   1400.000  charnok_alpha     Charnok factor for Zos calculation.
+      0.500  zos_hsig_alpha    Factor for Zos calculation using Hsig(Awave).
+      0.250  sz_alpha          Factor for Wave dissipation surface tke flux .
+    100.000  crgban_cw         Factor for Craig/Banner surface tke flux.
+ 3.0000E-04  rdrg              Linear bottom drag coefficient (m/s).
+ 1.2500E-03  rdrg2             Quadratic bottom drag coefficient.
+ 2.0000E-02  Zob               Bottom roughness (m).
+ 2.0000E-02  Zos               Surface roughness (m).
+ 1.0000E-01  Dcrit             Minimum depth for wetting and drying (m).
+          5  lmd_Jwt           Jerlov water type.
+          1  Vtransform        S-coordinate transformation equation.
+          1  Vstretching       S-coordinate stretching function.
+ 7.0000E+00  theta_s           S-coordinate surface control parameter.
+ 1.0000E-01  theta_b           S-coordinate bottom  control parameter.
+      8.000  Tcline            S-coordinate surface/bottom layer width (m) used
+                                 in vertical coordinate stretching.
+   1025.000  rho0              Mean density (kg/m3) for Boussinesq approximation.
+      0.000  dstart            Time-stamp assigned to model initialization (days).
+      0.000  tide_start        Reference time origin for tidal forcing (days).
+       0.00  time_ref          Reference time for units attribute (yyyymmdd.dd)
+ 3.0000E+01  Tnudg(01)         Nudging/relaxation time scale (days)
+                                 for tracer 01: temp
+ 3.0000E+01  Tnudg(02)         Nudging/relaxation time scale (days)
+                                 for tracer 02: salt
+ 0.0000E+00  Znudg             Nudging/relaxation time scale (days)
+                                 for free-surface.
+ 0.0000E+00  M2nudg            Nudging/relaxation time scale (days)
+                                 for 2D momentum.
+ 1.8000E+02  M3nudg            Nudging/relaxation time scale (days)
+                                 for 3D momentum.
+ 3.0000E+01  obcfac            Factor between passive and active
+                                 open boundary conditions.
+          F  VolCons(1)        NLM western  edge boundary volume conservation.
+          F  VolCons(2)        NLM southern edge boundary volume conservation.
+          F  VolCons(3)        NLM eastern  edge boundary volume conservation.
+          F  VolCons(4)        NLM northern edge boundary volume conservation.
+     10.000  T0                Background potential temperature (C) constant.
+     35.000  S0                Background salinity (PSU) constant.
+     -1.000  gamma2            Slipperiness variable: free-slip (1.0) or 
+                                                      no-slip (-1.0).
+          F  LuvSrc            Turning OFF momentum point Sources/Sinks.
+          F  LwSrc             Turning OFF volume influx point Sources/Sinks.
+          F  LtracerSrc(01)    Turning OFF point Sources/Sinks on tracer 01: temp
+          F  LtracerSrc(02)    Turning OFF point Sources/Sinks on tracer 02: salt
+          F  LsshCLM           Turning OFF processing of SSH climatology.
+          F  Lm2CLM            Turning OFF processing of 2D momentum climatology.
+          F  Lm3CLM            Turning OFF processing of 3D momentum climatology.
+          F  LtracerCLM(01)    Turning OFF processing of climatology tracer 01: temp
+          F  LtracerCLM(02)    Turning OFF processing of climatology tracer 02: salt
+          F  LnudgeM2CLM       Turning OFF nudging of 2D momentum climatology.
+          F  LnudgeM3CLM       Turning OFF nudging of 3D momentum climatology.
+          F  LnudgeTCLM(01)    Turning OFF nudging of climatology tracer 01: temp
+          F  LnudgeTCLM(02)    Turning OFF nudging of climatology tracer 02: salt
+
+          T  Hout(idFsur)      Write out free-surface.
+          T  Hout(idUbar)      Write out 2D U-momentum component.
+          T  Hout(idVbar)      Write out 2D V-momentum component.
+          T  Hout(idUvel)      Write out 3D U-momentum component.
+          T  Hout(idVvel)      Write out 3D V-momentum component.
+          T  Hout(idWvel)      Write out W-momentum component.
+          T  Hout(idOvel)      Write out omega vertical velocity.
+          T  Hout(idTvar)      Write out tracer 01: temp
+          T  Hout(idTvar)      Write out tracer 02: salt
+          T  Hout(idDano)      Write out density anomaly.
+
+          T  Aout(idFsur)      Write out averaged free-surface.
+          T  Aout(idUvel)      Write out averaged 3D U-momentum component.
+          T  Aout(idVvel)      Write out averaged 3D V-momentum component.
+          T  Aout(idTvar)      Write out averaged tracer 01: temp
+          T  Aout(idTvar)      Write out averaged tracer 02: salt
+
+ Output/Input Files:
+
+             Output Restart File:  output/SCS_rst.nc
+       Prefix for Averages Files:  output/SCS_avg
+                 Input Grid File:  Inputfiles/SCS/SCS_grd.nc
+  Nesting grid connectivity File:  Inputfiles/Dongsha60/SCS_Dongsha60_contact.nc
+    Input Nonlinear Initial File:  Inputfiles/SCS/SCS_rst_year4_half2_ini_Chl12.nc
+           Input Forcing File 01:  Inputfiles/SCS/roms_frc_tide_SCS.nc
+           Input Forcing File 02:  Inputfiles/SCS/SCS_frc_shf2021_ERA5.nc
+           Input Forcing File 03:  Inputfiles/SCS/SCS_frc_swf2021_ERA5.nc
+           Input Forcing File 04:  Inputfiles/SCS/SCS_frc_swrad2021_ERA5.nc
+           Input Forcing File 05:  Inputfiles/SCS/SCS_frc_wind2021_CCMP6hourly.nc
+           Input Forcing File 06:  Inputfiles/SCS/SCS_frc_dQdSST2021_ERA5.nc
+             Input Boundary File:  Inputfiles/SCS/SCS_bio_bry2006.nc
+         Biology Parameters File:  ROMS/External/bio_UMAINE15.in
+
+ Resolution, Grid 02: 0235x0245x034,  Parallel Nodes:  64,  Tiling: 008x008
+
+
+ Physical Parameters, Grid: 02
+ =============================
+
+        100  ntimes            Number of timesteps for 3-D equations.
+     20.000  dt                Timestep size (s) for 3-D equations.
+         30  ndtfast           Number of timesteps for 2-D equations between
+                                 each 3D timestep.
+          1  ERstr             Starting ensemble/perturbation run number.
+          1  ERend             Ending ensemble/perturbation run number.
+          0  nrrec             Number of restart records to read from disk.
+          T  LcycleRST         Switch to recycle time-records in restart file.
+          0  nRST              Number of timesteps between the writing of data
+                                 into restart fields.
+         50  ninfo             Number of timesteps between print of information
+                                 to standard output.
+          T  ldefout           Switch to create a new output NetCDF file(s).
+     999999  nHIS              Number of timesteps between the writing fields
+                                 into history file.
+          0  nQCK              Number of timesteps between the writing fields
+                                 into quicksave file.
+          1  ntsAVG            Starting timestep for the accumulation of output
+                                 time-averaged data.
+         50  nAVG              Number of timesteps between the writing of
+                                 time-averaged data into averages file.
+       4320  ndefAVG           Number of timesteps between creation of new
+                                 time-averaged file.
+ 0.0000E+00  nl_tnu4(01)       NLM Horizontal, biharmonic mixing coefficient
+                                 (m4/s) for tracer 01: temp
+ 0.0000E+00  nl_tnu4(02)       NLM Horizontal, biharmonic mixing coefficient
+                                 (m4/s) for tracer 02: salt
+ 2.0000E+01  nl_visc2          NLM Horizontal, harmonic mixing coefficient
+                                 (m2/s) for momentum.
+          F  LuvSponge         Turning OFF sponge on horizontal momentum.
+          F  LtracerSponge(01) Turning OFF sponge on tracer 01: temp
+          F  LtracerSponge(02) Turning OFF sponge on tracer 02: salt
+ 1.0000E-06  Akt_bak(01)       Background vertical mixing coefficient (m2/s)
+                                 for tracer 01: temp
+ 1.0000E-06  Akt_bak(02)       Background vertical mixing coefficient (m2/s)
+                                 for tracer 02: salt
+ 1.0000E-05  Akv_bak           Background vertical mixing coefficient (m2/s)
+                                 for momentum.
+ 5.0000E-06  Akk_bak           Background vertical mixing coefficient (m2/s)
+                                 for turbulent energy.
+ 5.0000E-06  Akp_bak           Background vertical mixing coefficient (m2/s)
+                                 for turbulent generic statistical field.
+      0.000  gls_p             GLS stability exponent.
+      1.000  gls_m             GLS turbulent kinetic energy exponent.
+      1.000  gls_n             GLS turbulent length scale exponent.
+ 5.0000E-06  gls_Kmin          GLS minimum value of turbulent kinetic energy.
+ 5.0000E-06  gls_Pmin          GLS minimum value of dissipation.
+ 5.5440E-01  gls_cmu0          GLS stability coefficient.
+ 9.0000E-01  gls_c1            GLS shear production coefficient.
+ 5.2000E-01  gls_c2            GLS dissipation coefficient.
+ 2.5000E+00  gls_c3m           GLS stable buoyancy production coefficient.
+ 1.0000E+00  gls_c3p           GLS unstable buoyancy production coefficient.
+ 1.9600E+00  gls_sigk          GLS constant Schmidt number for TKE.
+ 1.9600E+00  gls_sigp          GLS constant Schmidt number for PSI.
+   1400.000  charnok_alpha     Charnok factor for Zos calculation.
+      0.500  zos_hsig_alpha    Factor for Zos calculation using Hsig(Awave).
+      0.250  sz_alpha          Factor for Wave dissipation surface tke flux .
+    100.000  crgban_cw         Factor for Craig/Banner surface tke flux.
+ 3.0000E-04  rdrg              Linear bottom drag coefficient (m/s).
+ 1.2500E-03  rdrg2             Quadratic bottom drag coefficient.
+ 2.0000E-02  Zob               Bottom roughness (m).
+ 2.0000E-02  Zos               Surface roughness (m).
+ 1.0000E-01  Dcrit             Minimum depth for wetting and drying (m).
+          5  lmd_Jwt           Jerlov water type.
+          1  Vtransform        S-coordinate transformation equation.
+          1  Vstretching       S-coordinate stretching function.
+ 7.0000E+00  theta_s           S-coordinate surface control parameter.
+ 1.0000E-01  theta_b           S-coordinate bottom  control parameter.
+      8.000  Tcline            S-coordinate surface/bottom layer width (m) used
+                                 in vertical coordinate stretching.
+   1025.000  rho0              Mean density (kg/m3) for Boussinesq approximation.
+      0.000  dstart            Time-stamp assigned to model initialization (days).
+      0.000  tide_start        Reference time origin for tidal forcing (days).
+       0.00  time_ref          Reference time for units attribute (yyyymmdd.dd)
+ 3.0000E+01  Tnudg(01)         Nudging/relaxation time scale (days)
+                                 for tracer 01: temp
+ 3.0000E+01  Tnudg(02)         Nudging/relaxation time scale (days)
+                                 for tracer 02: salt
+ 0.0000E+00  Znudg             Nudging/relaxation time scale (days)
+                                 for free-surface.
+ 0.0000E+00  M2nudg            Nudging/relaxation time scale (days)
+                                 for 2D momentum.
+ 0.0000E+00  M3nudg            Nudging/relaxation time scale (days)
+                                 for 3D momentum.
+ 0.0000E+00  obcfac            Factor between passive and active
+                                 open boundary conditions.
+          F  VolCons(1)        NLM western  edge boundary volume conservation.
+          F  VolCons(2)        NLM southern edge boundary volume conservation.
+          F  VolCons(3)        NLM eastern  edge boundary volume conservation.
+          F  VolCons(4)        NLM northern edge boundary volume conservation.
+     10.000  T0                Background potential temperature (C) constant.
+     35.000  S0                Background salinity (PSU) constant.
+     -1.000  gamma2            Slipperiness variable: free-slip (1.0) or 
+                                                      no-slip (-1.0).
+          F  LuvSrc            Turning OFF momentum point Sources/Sinks.
+          F  LwSrc             Turning OFF volume influx point Sources/Sinks.
+          F  LtracerSrc(01)    Turning OFF point Sources/Sinks on tracer 01: temp
+          F  LtracerSrc(02)    Turning OFF point Sources/Sinks on tracer 02: salt
+          F  LsshCLM           Turning OFF processing of SSH climatology.
+          F  Lm2CLM            Turning OFF processing of 2D momentum climatology.
+          F  Lm3CLM            Turning OFF processing of 3D momentum climatology.
+          F  LtracerCLM(01)    Turning OFF processing of climatology tracer 01: temp
+          F  LtracerCLM(02)    Turning OFF processing of climatology tracer 02: salt
+          F  LnudgeM2CLM       Turning OFF nudging of 2D momentum climatology.
+          F  LnudgeM3CLM       Turning OFF nudging of 3D momentum climatology.
+          F  LnudgeTCLM(01)    Turning OFF nudging of climatology tracer 01: temp
+          F  LnudgeTCLM(02)    Turning OFF nudging of climatology tracer 02: salt
+
+          T  Hout(idFsur)      Write out free-surface.
+          T  Hout(idUbar)      Write out 2D U-momentum component.
+          T  Hout(idVbar)      Write out 2D V-momentum component.
+          T  Hout(idUvel)      Write out 3D U-momentum component.
+          T  Hout(idVvel)      Write out 3D V-momentum component.
+          T  Hout(idWvel)      Write out W-momentum component.
+          T  Hout(idOvel)      Write out omega vertical velocity.
+          T  Hout(idTvar)      Write out tracer 01: temp
+          T  Hout(idTvar)      Write out tracer 02: salt
+          T  Hout(idDano)      Write out density anomaly.
+
+          T  Aout(idFsur)      Write out averaged free-surface.
+          T  Aout(idUvel)      Write out averaged 3D U-momentum component.
+          T  Aout(idVvel)      Write out averaged 3D V-momentum component.
+          T  Aout(idTvar)      Write out averaged tracer 01: temp
+          T  Aout(idTvar)      Write out averaged tracer 02: salt
+
+ Output/Input Files:
+
+             Output Restart File:  output/Dongsha60_rst.nc
+       Prefix for Averages Files:  output/Dongsha60_avg
+                 Input Grid File:  Inputfiles/Dongsha60/Dongsha60_grd.nc
+  Nesting grid connectivity File:  Inputfiles/Dongsha60/SCS_Dongsha60_contact.nc
+    Input Nonlinear Initial File:  Inputfiles/Dongsha60/Dongsha60_ini_from_SCS_rst_year4_half2.nc
+           Input Forcing File 01:  Inputfiles/Dongsha60/Dongsha60_frc_shf2021_ERA5.nc
+           Input Forcing File 02:  Inputfiles/Dongsha60/Dongsha60_frc_swf2021_ERA5.nc
+           Input Forcing File 03:  Inputfiles/Dongsha60/Dongsha60_frc_swrad2021_ERA5.nc
+           Input Forcing File 04:  Inputfiles/Dongsha60/Dongsha60_frc_dQdSST2021_ERA5.nc
+           Input Forcing File 05:  Inputfiles/Dongsha60/Dongsha60_frc_wind2021_CCMP6hourly.nc
+         Biology Parameters File:  ROMS/External/bio_UMAINE15.in
+
+ Tile partition information for Grid 01:  0359x0326x0034  tiling: 008x008
+
+     tile     Istr     Iend     Jstr     Jend     Npts
+
+        0        1       45        1       40    61200
+        1       46       90        1       40    61200
+        2       91      135        1       40    61200
+        3      136      180        1       40    61200
+        4      181      225        1       40    61200
+        5      226      270        1       40    61200
+        6      271      315        1       40    61200
+        7      316      359        1       40    59840
+        8        1       45       41       81    62730
+        9       46       90       41       81    62730
+       10       91      135       41       81    62730
+       11      136      180       41       81    62730
+       12      181      225       41       81    62730
+       13      226      270       41       81    62730
+       14      271      315       41       81    62730
+       15      316      359       41       81    61336
+       16        1       45       82      122    62730
+       17       46       90       82      122    62730
+       18       91      135       82      122    62730
+       19      136      180       82      122    62730
+       20      181      225       82      122    62730
+       21      226      270       82      122    62730
+       22      271      315       82      122    62730
+       23      316      359       82      122    61336
+       24        1       45      123      163    62730
+       25       46       90      123      163    62730
+       26       91      135      123      163    62730
+       27      136      180      123      163    62730
+       28      181      225      123      163    62730
+       29      226      270      123      163    62730
+       30      271      315      123      163    62730
+       31      316      359      123      163    61336
+       32        1       45      164      204    62730
+       33       46       90      164      204    62730
+       34       91      135      164      204    62730
+       35      136      180      164      204    62730
+       36      181      225      164      204    62730
+       37      226      270      164      204    62730
+       38      271      315      164      204    62730
+       39      316      359      164      204    61336
+       40        1       45      205      245    62730
+       41       46       90      205      245    62730
+       42       91      135      205      245    62730
+       43      136      180      205      245    62730
+       44      181      225      205      245    62730
+       45      226      270      205      245    62730
+       46      271      315      205      245    62730
+       47      316      359      205      245    61336
+       48        1       45      246      286    62730
+       49       46       90      246      286    62730
+       50       91      135      246      286    62730
+       51      136      180      246      286    62730
+       52      181      225      246      286    62730
+       53      226      270      246      286    62730
+       54      271      315      246      286    62730
+       55      316      359      246      286    61336
+       56        1       45      287      326    61200
+       57       46       90      287      326    61200
+       58       91      135      287      326    61200
+       59      136      180      287      326    61200
+       60      181      225      287      326    61200
+       61      226      270      287      326    61200
+       62      271      315      287      326    61200
+       63      316      359      287      326    59840
+
+ Tile partition information for Grid 02:  0235x0245x0034  tiling: 008x008
+
+     tile     Istr     Iend     Jstr     Jend     Npts
+
+        0        1       28        1       30    28560
+        1       29       58        1       30    30600
+        2       59       88        1       30    30600
+        3       89      118        1       30    30600
+        4      119      148        1       30    30600
+        5      149      178        1       30    30600
+        6      179      208        1       30    30600
+        7      209      235        1       30    27540
+        8        1       28       31       61    29512
+        9       29       58       31       61    31620
+       10       59       88       31       61    31620
+       11       89      118       31       61    31620
+       12      119      148       31       61    31620
+       13      149      178       31       61    31620
+       14      179      208       31       61    31620
+       15      209      235       31       61    28458
+       16        1       28       62       92    29512
+       17       29       58       62       92    31620
+       18       59       88       62       92    31620
+       19       89      118       62       92    31620
+       20      119      148       62       92    31620
+       21      149      178       62       92    31620
+       22      179      208       62       92    31620
+       23      209      235       62       92    28458
+       24        1       28       93      123    29512
+       25       29       58       93      123    31620
+       26       59       88       93      123    31620
+       27       89      118       93      123    31620
+       28      119      148       93      123    31620
+       29      149      178       93      123    31620
+       30      179      208       93      123    31620
+       31      209      235       93      123    28458
+       32        1       28      124      154    29512
+       33       29       58      124      154    31620
+       34       59       88      124      154    31620
+       35       89      118      124      154    31620
+       36      119      148      124      154    31620
+       37      149      178      124      154    31620
+       38      179      208      124      154    31620
+       39      209      235      124      154    28458
+       40        1       28      155      185    29512
+       41       29       58      155      185    31620
+       42       59       88      155      185    31620
+       43       89      118      155      185    31620
+       44      119      148      155      185    31620
+       45      149      178      155      185    31620
+       46      179      208      155      185    31620
+       47      209      235      155      185    28458
+       48        1       28      186      216    29512
+       49       29       58      186      216    31620
+       50       59       88      186      216    31620
+       51       89      118      186      216    31620
+       52      119      148      186      216    31620
+       53      149      178      186      216    31620
+       54      179      208      186      216    31620
+       55      209      235      186      216    28458
+       56        1       28      217      245    27608
+       57       29       58      217      245    29580
+       58       59       88      217      245    29580
+       59       89      118      217      245    29580
+       60      119      148      217      245    29580
+       61      149      178      217      245    29580
+       62      179      208      217      245    29580
+       63      209      235      217      245    26622
+
+ Tile minimum and maximum fractional coordinates for Grid 01:
+   (interior points only)
+
+     tile     Xmin     Xmax     Ymin     Ymax     grid
+
+        0     0.50    45.50     0.50    40.50  RHO-points
+        1    45.50    90.50     0.50    40.50  RHO-points
+        2    90.50   135.50     0.50    40.50  RHO-points
+        3   135.50   180.50     0.50    40.50  RHO-points
+        4   180.50   225.50     0.50    40.50  RHO-points
+        5   225.50   270.50     0.50    40.50  RHO-points
+        6   270.50   315.50     0.50    40.50  RHO-points
+        7   315.50   359.50     0.50    40.50  RHO-points
+        8     0.50    45.50    40.50    81.50  RHO-points
+        9    45.50    90.50    40.50    81.50  RHO-points
+       10    90.50   135.50    40.50    81.50  RHO-points
+       11   135.50   180.50    40.50    81.50  RHO-points
+       12   180.50   225.50    40.50    81.50  RHO-points
+       13   225.50   270.50    40.50    81.50  RHO-points
+       14   270.50   315.50    40.50    81.50  RHO-points
+       15   315.50   359.50    40.50    81.50  RHO-points
+       16     0.50    45.50    81.50   122.50  RHO-points
+       17    45.50    90.50    81.50   122.50  RHO-points
+       18    90.50   135.50    81.50   122.50  RHO-points
+       19   135.50   180.50    81.50   122.50  RHO-points
+       20   180.50   225.50    81.50   122.50  RHO-points
+       21   225.50   270.50    81.50   122.50  RHO-points
+       22   270.50   315.50    81.50   122.50  RHO-points
+       23   315.50   359.50    81.50   122.50  RHO-points
+       24     0.50    45.50   122.50   163.50  RHO-points
+       25    45.50    90.50   122.50   163.50  RHO-points
+       26    90.50   135.50   122.50   163.50  RHO-points
+       27   135.50   180.50   122.50   163.50  RHO-points
+       28   180.50   225.50   122.50   163.50  RHO-points
+       29   225.50   270.50   122.50   163.50  RHO-points
+       30   270.50   315.50   122.50   163.50  RHO-points
+       31   315.50   359.50   122.50   163.50  RHO-points
+       32     0.50    45.50   163.50   204.50  RHO-points
+       33    45.50    90.50   163.50   204.50  RHO-points
+       34    90.50   135.50   163.50   204.50  RHO-points
+       35   135.50   180.50   163.50   204.50  RHO-points
+       36   180.50   225.50   163.50   204.50  RHO-points
+       37   225.50   270.50   163.50   204.50  RHO-points
+       38   270.50   315.50   163.50   204.50  RHO-points
+       39   315.50   359.50   163.50   204.50  RHO-points
+       40     0.50    45.50   204.50   245.50  RHO-points
+       41    45.50    90.50   204.50   245.50  RHO-points
+       42    90.50   135.50   204.50   245.50  RHO-points
+       43   135.50   180.50   204.50   245.50  RHO-points
+       44   180.50   225.50   204.50   245.50  RHO-points
+       45   225.50   270.50   204.50   245.50  RHO-points
+       46   270.50   315.50   204.50   245.50  RHO-points
+       47   315.50   359.50   204.50   245.50  RHO-points
+       48     0.50    45.50   245.50   286.50  RHO-points
+       49    45.50    90.50   245.50   286.50  RHO-points
+       50    90.50   135.50   245.50   286.50  RHO-points
+       51   135.50   180.50   245.50   286.50  RHO-points
+       52   180.50   225.50   245.50   286.50  RHO-points
+       53   225.50   270.50   245.50   286.50  RHO-points
+       54   270.50   315.50   245.50   286.50  RHO-points
+       55   315.50   359.50   245.50   286.50  RHO-points
+       56     0.50    45.50   286.50   326.50  RHO-points
+       57    45.50    90.50   286.50   326.50  RHO-points
+       58    90.50   135.50   286.50   326.50  RHO-points
+       59   135.50   180.50   286.50   326.50  RHO-points
+       60   180.50   225.50   286.50   326.50  RHO-points
+       61   225.50   270.50   286.50   326.50  RHO-points
+       62   270.50   315.50   286.50   326.50  RHO-points
+       63   315.50   359.50   286.50   326.50  RHO-points
+
+        0     1.00    45.50     0.50    40.50    U-points
+        1    45.50    90.50     0.50    40.50    U-points
+        2    90.50   135.50     0.50    40.50    U-points
+        3   135.50   180.50     0.50    40.50    U-points
+        4   180.50   225.50     0.50    40.50    U-points
+        5   225.50   270.50     0.50    40.50    U-points
+        6   270.50   315.50     0.50    40.50    U-points
+        7   315.50   359.00     0.50    40.50    U-points
+        8     1.00    45.50    40.50    81.50    U-points
+        9    45.50    90.50    40.50    81.50    U-points
+       10    90.50   135.50    40.50    81.50    U-points
+       11   135.50   180.50    40.50    81.50    U-points
+       12   180.50   225.50    40.50    81.50    U-points
+       13   225.50   270.50    40.50    81.50    U-points
+       14   270.50   315.50    40.50    81.50    U-points
+       15   315.50   359.00    40.50    81.50    U-points
+       16     1.00    45.50    81.50   122.50    U-points
+       17    45.50    90.50    81.50   122.50    U-points
+       18    90.50   135.50    81.50   122.50    U-points
+       19   135.50   180.50    81.50   122.50    U-points
+       20   180.50   225.50    81.50   122.50    U-points
+       21   225.50   270.50    81.50   122.50    U-points
+       22   270.50   315.50    81.50   122.50    U-points
+       23   315.50   359.00    81.50   122.50    U-points
+       24     1.00    45.50   122.50   163.50    U-points
+       25    45.50    90.50   122.50   163.50    U-points
+       26    90.50   135.50   122.50   163.50    U-points
+       27   135.50   180.50   122.50   163.50    U-points
+       28   180.50   225.50   122.50   163.50    U-points
+       29   225.50   270.50   122.50   163.50    U-points
+       30   270.50   315.50   122.50   163.50    U-points
+       31   315.50   359.00   122.50   163.50    U-points
+       32     1.00    45.50   163.50   204.50    U-points
+       33    45.50    90.50   163.50   204.50    U-points
+       34    90.50   135.50   163.50   204.50    U-points
+       35   135.50   180.50   163.50   204.50    U-points
+       36   180.50   225.50   163.50   204.50    U-points
+       37   225.50   270.50   163.50   204.50    U-points
+       38   270.50   315.50   163.50   204.50    U-points
+       39   315.50   359.00   163.50   204.50    U-points
+       40     1.00    45.50   204.50   245.50    U-points
+       41    45.50    90.50   204.50   245.50    U-points
+       42    90.50   135.50   204.50   245.50    U-points
+       43   135.50   180.50   204.50   245.50    U-points
+       44   180.50   225.50   204.50   245.50    U-points
+       45   225.50   270.50   204.50   245.50    U-points
+       46   270.50   315.50   204.50   245.50    U-points
+       47   315.50   359.00   204.50   245.50    U-points
+       48     1.00    45.50   245.50   286.50    U-points
+       49    45.50    90.50   245.50   286.50    U-points
+       50    90.50   135.50   245.50   286.50    U-points
+       51   135.50   180.50   245.50   286.50    U-points
+       52   180.50   225.50   245.50   286.50    U-points
+       53   225.50   270.50   245.50   286.50    U-points
+       54   270.50   315.50   245.50   286.50    U-points
+       55   315.50   359.00   245.50   286.50    U-points
+       56     1.00    45.50   286.50   326.50    U-points
+       57    45.50    90.50   286.50   326.50    U-points
+       58    90.50   135.50   286.50   326.50    U-points
+       59   135.50   180.50   286.50   326.50    U-points
+       60   180.50   225.50   286.50   326.50    U-points
+       61   225.50   270.50   286.50   326.50    U-points
+       62   270.50   315.50   286.50   326.50    U-points
+       63   315.50   359.00   286.50   326.50    U-points
+
+        0     0.50    45.50     1.00    40.50    V-points
+        1    45.50    90.50     1.00    40.50    V-points
+        2    90.50   135.50     1.00    40.50    V-points
+        3   135.50   180.50     1.00    40.50    V-points
+        4   180.50   225.50     1.00    40.50    V-points
+        5   225.50   270.50     1.00    40.50    V-points
+        6   270.50   315.50     1.00    40.50    V-points
+        7   315.50   359.50     1.00    40.50    V-points
+        8     0.50    45.50    40.50    81.50    V-points
+        9    45.50    90.50    40.50    81.50    V-points
+       10    90.50   135.50    40.50    81.50    V-points
+       11   135.50   180.50    40.50    81.50    V-points
+       12   180.50   225.50    40.50    81.50    V-points
+       13   225.50   270.50    40.50    81.50    V-points
+       14   270.50   315.50    40.50    81.50    V-points
+       15   315.50   359.50    40.50    81.50    V-points
+       16     0.50    45.50    81.50   122.50    V-points
+       17    45.50    90.50    81.50   122.50    V-points
+       18    90.50   135.50    81.50   122.50    V-points
+       19   135.50   180.50    81.50   122.50    V-points
+       20   180.50   225.50    81.50   122.50    V-points
+       21   225.50   270.50    81.50   122.50    V-points
+       22   270.50   315.50    81.50   122.50    V-points
+       23   315.50   359.50    81.50   122.50    V-points
+       24     0.50    45.50   122.50   163.50    V-points
+       25    45.50    90.50   122.50   163.50    V-points
+       26    90.50   135.50   122.50   163.50    V-points
+       27   135.50   180.50   122.50   163.50    V-points
+       28   180.50   225.50   122.50   163.50    V-points
+       29   225.50   270.50   122.50   163.50    V-points
+       30   270.50   315.50   122.50   163.50    V-points
+       31   315.50   359.50   122.50   163.50    V-points
+       32     0.50    45.50   163.50   204.50    V-points
+       33    45.50    90.50   163.50   204.50    V-points
+       34    90.50   135.50   163.50   204.50    V-points
+       35   135.50   180.50   163.50   204.50    V-points
+       36   180.50   225.50   163.50   204.50    V-points
+       37   225.50   270.50   163.50   204.50    V-points
+       38   270.50   315.50   163.50   204.50    V-points
+       39   315.50   359.50   163.50   204.50    V-points
+       40     0.50    45.50   204.50   245.50    V-points
+       41    45.50    90.50   204.50   245.50    V-points
+       42    90.50   135.50   204.50   245.50    V-points
+       43   135.50   180.50   204.50   245.50    V-points
+       44   180.50   225.50   204.50   245.50    V-points
+       45   225.50   270.50   204.50   245.50    V-points
+       46   270.50   315.50   204.50   245.50    V-points
+       47   315.50   359.50   204.50   245.50    V-points
+       48     0.50    45.50   245.50   286.50    V-points
+       49    45.50    90.50   245.50   286.50    V-points
+       50    90.50   135.50   245.50   286.50    V-points
+       51   135.50   180.50   245.50   286.50    V-points
+       52   180.50   225.50   245.50   286.50    V-points
+       53   225.50   270.50   245.50   286.50    V-points
+       54   270.50   315.50   245.50   286.50    V-points
+       55   315.50   359.50   245.50   286.50    V-points
+       56     0.50    45.50   286.50   326.00    V-points
+       57    45.50    90.50   286.50   326.00    V-points
+       58    90.50   135.50   286.50   326.00    V-points
+       59   135.50   180.50   286.50   326.00    V-points
+       60   180.50   225.50   286.50   326.00    V-points
+       61   225.50   270.50   286.50   326.00    V-points
+       62   270.50   315.50   286.50   326.00    V-points
+       63   315.50   359.50   286.50   326.00    V-points
+
+ Tile minimum and maximum fractional coordinates for Grid 02:
+   (interior points only)
+
+     tile     Xmin     Xmax     Ymin     Ymax     grid
+
+        0     0.50    28.50     0.50    30.50  RHO-points
+        1    28.50    58.50     0.50    30.50  RHO-points
+        2    58.50    88.50     0.50    30.50  RHO-points
+        3    88.50   118.50     0.50    30.50  RHO-points
+        4   118.50   148.50     0.50    30.50  RHO-points
+        5   148.50   178.50     0.50    30.50  RHO-points
+        6   178.50   208.50     0.50    30.50  RHO-points
+        7   208.50   235.50     0.50    30.50  RHO-points
+        8     0.50    28.50    30.50    61.50  RHO-points
+        9    28.50    58.50    30.50    61.50  RHO-points
+       10    58.50    88.50    30.50    61.50  RHO-points
+       11    88.50   118.50    30.50    61.50  RHO-points
+       12   118.50   148.50    30.50    61.50  RHO-points
+       13   148.50   178.50    30.50    61.50  RHO-points
+       14   178.50   208.50    30.50    61.50  RHO-points
+       15   208.50   235.50    30.50    61.50  RHO-points
+       16     0.50    28.50    61.50    92.50  RHO-points
+       17    28.50    58.50    61.50    92.50  RHO-points
+       18    58.50    88.50    61.50    92.50  RHO-points
+       19    88.50   118.50    61.50    92.50  RHO-points
+       20   118.50   148.50    61.50    92.50  RHO-points
+       21   148.50   178.50    61.50    92.50  RHO-points
+       22   178.50   208.50    61.50    92.50  RHO-points
+       23   208.50   235.50    61.50    92.50  RHO-points
+       24     0.50    28.50    92.50   123.50  RHO-points
+       25    28.50    58.50    92.50   123.50  RHO-points
+       26    58.50    88.50    92.50   123.50  RHO-points
+       27    88.50   118.50    92.50   123.50  RHO-points
+       28   118.50   148.50    92.50   123.50  RHO-points
+       29   148.50   178.50    92.50   123.50  RHO-points
+       30   178.50   208.50    92.50   123.50  RHO-points
+       31   208.50   235.50    92.50   123.50  RHO-points
+       32     0.50    28.50   123.50   154.50  RHO-points
+       33    28.50    58.50   123.50   154.50  RHO-points
+       34    58.50    88.50   123.50   154.50  RHO-points
+       35    88.50   118.50   123.50   154.50  RHO-points
+       36   118.50   148.50   123.50   154.50  RHO-points
+       37   148.50   178.50   123.50   154.50  RHO-points
+       38   178.50   208.50   123.50   154.50  RHO-points
+       39   208.50   235.50   123.50   154.50  RHO-points
+       40     0.50    28.50   154.50   185.50  RHO-points
+       41    28.50    58.50   154.50   185.50  RHO-points
+       42    58.50    88.50   154.50   185.50  RHO-points
+       43    88.50   118.50   154.50   185.50  RHO-points
+       44   118.50   148.50   154.50   185.50  RHO-points
+       45   148.50   178.50   154.50   185.50  RHO-points
+       46   178.50   208.50   154.50   185.50  RHO-points
+       47   208.50   235.50   154.50   185.50  RHO-points
+       48     0.50    28.50   185.50   216.50  RHO-points
+       49    28.50    58.50   185.50   216.50  RHO-points
+       50    58.50    88.50   185.50   216.50  RHO-points
+       51    88.50   118.50   185.50   216.50  RHO-points
+       52   118.50   148.50   185.50   216.50  RHO-points
+       53   148.50   178.50   185.50   216.50  RHO-points
+       54   178.50   208.50   185.50   216.50  RHO-points
+       55   208.50   235.50   185.50   216.50  RHO-points
+       56     0.50    28.50   216.50   245.50  RHO-points
+       57    28.50    58.50   216.50   245.50  RHO-points
+       58    58.50    88.50   216.50   245.50  RHO-points
+       59    88.50   118.50   216.50   245.50  RHO-points
+       60   118.50   148.50   216.50   245.50  RHO-points
+       61   148.50   178.50   216.50   245.50  RHO-points
+       62   178.50   208.50   216.50   245.50  RHO-points
+       63   208.50   235.50   216.50   245.50  RHO-points
+
+        0     1.00    28.50     0.50    30.50    U-points
+        1    28.50    58.50     0.50    30.50    U-points
+        2    58.50    88.50     0.50    30.50    U-points
+        3    88.50   118.50     0.50    30.50    U-points
+        4   118.50   148.50     0.50    30.50    U-points
+        5   148.50   178.50     0.50    30.50    U-points
+        6   178.50   208.50     0.50    30.50    U-points
+        7   208.50   235.00     0.50    30.50    U-points
+        8     1.00    28.50    30.50    61.50    U-points
+        9    28.50    58.50    30.50    61.50    U-points
+       10    58.50    88.50    30.50    61.50    U-points
+       11    88.50   118.50    30.50    61.50    U-points
+       12   118.50   148.50    30.50    61.50    U-points
+       13   148.50   178.50    30.50    61.50    U-points
+       14   178.50   208.50    30.50    61.50    U-points
+       15   208.50   235.00    30.50    61.50    U-points
+       16     1.00    28.50    61.50    92.50    U-points
+       17    28.50    58.50    61.50    92.50    U-points
+       18    58.50    88.50    61.50    92.50    U-points
+       19    88.50   118.50    61.50    92.50    U-points
+       20   118.50   148.50    61.50    92.50    U-points
+       21   148.50   178.50    61.50    92.50    U-points
+       22   178.50   208.50    61.50    92.50    U-points
+       23   208.50   235.00    61.50    92.50    U-points
+       24     1.00    28.50    92.50   123.50    U-points
+       25    28.50    58.50    92.50   123.50    U-points
+       26    58.50    88.50    92.50   123.50    U-points
+       27    88.50   118.50    92.50   123.50    U-points
+       28   118.50   148.50    92.50   123.50    U-points
+       29   148.50   178.50    92.50   123.50    U-points
+       30   178.50   208.50    92.50   123.50    U-points
+       31   208.50   235.00    92.50   123.50    U-points
+       32     1.00    28.50   123.50   154.50    U-points
+       33    28.50    58.50   123.50   154.50    U-points
+       34    58.50    88.50   123.50   154.50    U-points
+       35    88.50   118.50   123.50   154.50    U-points
+       36   118.50   148.50   123.50   154.50    U-points
+       37   148.50   178.50   123.50   154.50    U-points
+       38   178.50   208.50   123.50   154.50    U-points
+       39   208.50   235.00   123.50   154.50    U-points
+       40     1.00    28.50   154.50   185.50    U-points
+       41    28.50    58.50   154.50   185.50    U-points
+       42    58.50    88.50   154.50   185.50    U-points
+       43    88.50   118.50   154.50   185.50    U-points
+       44   118.50   148.50   154.50   185.50    U-points
+       45   148.50   178.50   154.50   185.50    U-points
+       46   178.50   208.50   154.50   185.50    U-points
+       47   208.50   235.00   154.50   185.50    U-points
+       48     1.00    28.50   185.50   216.50    U-points
+       49    28.50    58.50   185.50   216.50    U-points
+       50    58.50    88.50   185.50   216.50    U-points
+       51    88.50   118.50   185.50   216.50    U-points
+       52   118.50   148.50   185.50   216.50    U-points
+       53   148.50   178.50   185.50   216.50    U-points
+       54   178.50   208.50   185.50   216.50    U-points
+       55   208.50   235.00   185.50   216.50    U-points
+       56     1.00    28.50   216.50   245.50    U-points
+       57    28.50    58.50   216.50   245.50    U-points
+       58    58.50    88.50   216.50   245.50    U-points
+       59    88.50   118.50   216.50   245.50    U-points
+       60   118.50   148.50   216.50   245.50    U-points
+       61   148.50   178.50   216.50   245.50    U-points
+       62   178.50   208.50   216.50   245.50    U-points
+       63   208.50   235.00   216.50   245.50    U-points
+
+        0     0.50    28.50     1.00    30.50    V-points
+        1    28.50    58.50     1.00    30.50    V-points
+        2    58.50    88.50     1.00    30.50    V-points
+        3    88.50   118.50     1.00    30.50    V-points
+        4   118.50   148.50     1.00    30.50    V-points
+        5   148.50   178.50     1.00    30.50    V-points
+        6   178.50   208.50     1.00    30.50    V-points
+        7   208.50   235.50     1.00    30.50    V-points
+        8     0.50    28.50    30.50    61.50    V-points
+        9    28.50    58.50    30.50    61.50    V-points
+       10    58.50    88.50    30.50    61.50    V-points
+       11    88.50   118.50    30.50    61.50    V-points
+       12   118.50   148.50    30.50    61.50    V-points
+       13   148.50   178.50    30.50    61.50    V-points
+       14   178.50   208.50    30.50    61.50    V-points
+       15   208.50   235.50    30.50    61.50    V-points
+       16     0.50    28.50    61.50    92.50    V-points
+       17    28.50    58.50    61.50    92.50    V-points
+       18    58.50    88.50    61.50    92.50    V-points
+       19    88.50   118.50    61.50    92.50    V-points
+       20   118.50   148.50    61.50    92.50    V-points
+       21   148.50   178.50    61.50    92.50    V-points
+       22   178.50   208.50    61.50    92.50    V-points
+       23   208.50   235.50    61.50    92.50    V-points
+       24     0.50    28.50    92.50   123.50    V-points
+       25    28.50    58.50    92.50   123.50    V-points
+       26    58.50    88.50    92.50   123.50    V-points
+       27    88.50   118.50    92.50   123.50    V-points
+       28   118.50   148.50    92.50   123.50    V-points
+       29   148.50   178.50    92.50   123.50    V-points
+       30   178.50   208.50    92.50   123.50    V-points
+       31   208.50   235.50    92.50   123.50    V-points
+       32     0.50    28.50   123.50   154.50    V-points
+       33    28.50    58.50   123.50   154.50    V-points
+       34    58.50    88.50   123.50   154.50    V-points
+       35    88.50   118.50   123.50   154.50    V-points
+       36   118.50   148.50   123.50   154.50    V-points
+       37   148.50   178.50   123.50   154.50    V-points
+       38   178.50   208.50   123.50   154.50    V-points
+       39   208.50   235.50   123.50   154.50    V-points
+       40     0.50    28.50   154.50   185.50    V-points
+       41    28.50    58.50   154.50   185.50    V-points
+       42    58.50    88.50   154.50   185.50    V-points
+       43    88.50   118.50   154.50   185.50    V-points
+       44   118.50   148.50   154.50   185.50    V-points
+       45   148.50   178.50   154.50   185.50    V-points
+       46   178.50   208.50   154.50   185.50    V-points
+       47   208.50   235.50   154.50   185.50    V-points
+       48     0.50    28.50   185.50   216.50    V-points
+       49    28.50    58.50   185.50   216.50    V-points
+       50    58.50    88.50   185.50   216.50    V-points
+       51    88.50   118.50   185.50   216.50    V-points
+       52   118.50   148.50   185.50   216.50    V-points
+       53   148.50   178.50   185.50   216.50    V-points
+       54   178.50   208.50   185.50   216.50    V-points
+       55   208.50   235.50   185.50   216.50    V-points
+       56     0.50    28.50   216.50   245.00    V-points
+       57    28.50    58.50   216.50   245.00    V-points
+       58    58.50    88.50   216.50   245.00    V-points
+       59    88.50   118.50   216.50   245.00    V-points
+       60   118.50   148.50   216.50   245.00    V-points
+       61   148.50   178.50   216.50   245.00    V-points
+       62   178.50   208.50   216.50   245.00    V-points
+       63   208.50   235.50   216.50   245.00    V-points
+
+ Maximum halo size in XI and ETA directions:
+
+               HaloSizeI(1) =     177
+               HaloSizeJ(1) =     165
+                TileSide(1) =      53
+                TileSize(1) =    2597
+
+
+ Maximum halo size in XI and ETA directions:
+
+               HaloSizeI(2) =     132
+               HaloSizeJ(2) =     135
+                TileSide(2) =      39
+                TileSize(2) =    1482
+
+
+
+ UMaine CoSiNE Model Parameters, Grid: 01
+ =================================
+
+          1  BioIter         Number of iterations for nonlinear convergence.
+ 2.0000E-01  reg1            Microzooplankton excretion rate to ammonium
+                               [1/day].
+ 2.0000E-01  reg2            Mesozooplankton excretion rate to ammonium [1/day].
+ 2.0000E+00  gmaxs1          Maximum specific growth rate of small phytoplankton
+                               [1/day].
+ 2.5000E+00  gmaxs2          Maximum specific growth rate of diatom [1/day].
+ 1.6000E+00  beta1           Microzooplankton maximum grazing rate [1/day].
+ 6.5000E-01  beta2           Mesozooplankton maximum grazing rate [1/day].
+ 5.0000E-01  akz1            Half saturation constant for microzooplankton
+                               grazing [mmol_N/m3].
+ 2.5000E-01  akz2            Half saturation constant for mesozooplankton
+                               grazing [mmol_N/m3].
+ 4.6000E-01  PARfrac         Fraction of shortwave radiation that is
+                               photosynthetically active (nondimensional).
+ 2.5000E-02  amaxs1          Initial slope of P-I curve of small
+                               phytoplankton [1/(Watts/m2)/day].
+ 2.5000E-02  amaxs2          Initial slope of P-I curve of large
+                               phytoplankton [1/(Watts/m2)/day].
+ 8.0000E+01  parsats1        PAR saturation onset parameter of
+                               small phytoplankton [Watts/m2].
+ 8.0000E+01  parsats2        PAR saturation onset parameter of diatom
+                               [Watts/m2].
+ 5.5900E+00  pis1            Ammonium inhibition parameter for small
+                               phytoplankton [mmol_N/m3].
+ 4.0000E+00  pis2            Ammonium inhibition parameter for diatom
+                               [mmol_N/m3].
+ 1.0000E+00  akno3s1         Half saturation concentration for nitrate
+                               uptake by small phytoplankton [mmol_N/m3].
+ 3.0000E+00  akno3s2         Half saturation concentration for nitrate
+                               uptake by diatom [mmol_N/m3].
+ 1.0000E-01  aknh4s1         Half saturation concentration for ammonium
+                               uptake by small phytoplankton [mmol_N/m3].
+ 3.0000E-01  aknh4s2         Half saturation concentration for ammonium
+                               uptake by diatom [mmol_N/m3].
+ 1.0000E-01  akpo4s1         Half saturation concentration for phosphate
+                               uptake by small phytoplankton [mmol_P/m3].
+ 2.0000E-01  akpo4s2         Half saturation concentration for phosphate
+                               uptake by diatom [mmol_P/m3].
+ 5.0000E+02  akco2s1         Half saturation concentration for co2
+                               uptake by small phytoplankton [mmol_C/m3].
+ 5.0000E+02  akco2s2         Half saturation concentration for co2
+                               uptake by diatom [mmol_C/m3].
+ 4.5000E+00  aksio4s2        Half saturation constant for silicate
+                               uptake by diatom [mmol_N/m3].
+ 3.0000E+01  akox            Half saturation constant for oxidation
+                                [mmol_O/m3].
+ 3.6000E-02  ak1             Light attenuation coefficient of water [1/m].
+ 1.1000E-01  ak2             Specific light attenuation coefficient for
+                               phytoplankton [1/m/(mmol_N/m3)].
+ 1.0000E-01  bgamma0         Mesozooplankton specific mortality rate [1/day].
+ 7.5000E-01  bgamma1         Grazing efficiency of microzooplankton
+                               [nondimensional].
+ 7.5000E-01  bgamma2          Grazing efficiency of mesozooplankton
+                               [nondimensional].
+ 2.0000E-01  bgamma3         Death rate of small phytoplankton [1/day].
+ 1.0000E-01  bgamma4         Death rate of large phytoplankton [1/day].
+ 2.0000E-01  bgamma5         Decay rate of detritus [1/day].
+ 2.0000E+00  bgamma6          
+ 2.5000E-01  bgamma7         Nitrafication rate [1/day].
+ 1.5000E+01  wsd             Sinking velocity of detritus [m/day].
+ 2.5000E+01  wsdsi           Sinking velocity of detritus silicate [m/day].
+ 1.0000E+00  wsp             Sinking velocity of large phytoplankton [m/day].
+ 3.8000E+02  pco2a           Air pCO2 [ppmv].
+ 1.2000E+00  si2n            Silicate to nitrogen ratio [mol_Si/mol_N].
+ 6.2500E-02  p2n             Phosphorus to nitrogen ratio [mol_P/mol_N].
+ 8.6250E+00  o2no            Oxygen to nitrate ratio [mol_O2/mol_NO3].
+ 6.6250E+00  o2nh            Oxygen to ammonium ratio [mol_O2/mol_NH4].
+ 7.3000E+00  c2n             Carbon to nitrogen ratio [mol_C/mol_N].
+ 7.0000E-01  ro5             Grazing preference for diatom [nondimensional].
+ 2.0000E-01  ro6             Grazing preference for mesozooplankton
+                               [nondimensional].
+ 1.0000E-01  ro7             Grazing preference for detritus [nondimensional].
+ 1.5768E+00  Chl2cs1_m       Chlorophyll to nitrogen ratio for sphy
+                               [mg_Chl/mmol_N].
+ 1.5768E+00  Chl2cs2_m       Chlorophyll to nitrogen ratio for diatom
+                               [mg_Chl/mmol_N].
+ 1.0000E+01  tnu4(03)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 03: NO3
+ 1.0000E+01  tnu4(04)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 04: NH4
+ 1.0000E+01  tnu4(05)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 05: SiOH4
+ 1.0000E+01  tnu4(06)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 06: smallphytoplankton
+ 1.0000E+01  tnu4(07)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 07: diatom
+ 1.0000E+01  tnu4(08)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 08: microzooplankton
+ 1.0000E+01  tnu4(09)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 09: mesozooplankton
+ 1.0000E+01  tnu4(10)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 10: detritus
+ 1.0000E+01  tnu4(11)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 11: opal
+ 1.0000E+01  tnu4(12)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 12: PO4
+ 1.0000E+01  tnu4(13)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 13: oxygen
+ 1.0000E+01  tnu4(14)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 14: TIC
+ 1.0000E+01  tnu4(15)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 15: alkalinity
+ 1.0000E+01  tnu4(16)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 16: Chl1
+ 1.0000E+01  tnu4(17)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 17: Chl2
+ 1.0000E-06  Akt_bak(03)     Background vertical mixing coefficient (m2/s)
+                               for tracer 03: NO3
+ 1.0000E-06  Akt_bak(04)     Background vertical mixing coefficient (m2/s)
+                               for tracer 04: NH4
+ 1.0000E-06  Akt_bak(05)     Background vertical mixing coefficient (m2/s)
+                               for tracer 05: SiOH4
+ 1.0000E-06  Akt_bak(06)     Background vertical mixing coefficient (m2/s)
+                               for tracer 06: smallphytoplankton
+ 1.0000E-06  Akt_bak(07)     Background vertical mixing coefficient (m2/s)
+                               for tracer 07: diatom
+ 1.0000E-06  Akt_bak(08)     Background vertical mixing coefficient (m2/s)
+                               for tracer 08: microzooplankton
+ 1.0000E-06  Akt_bak(09)     Background vertical mixing coefficient (m2/s)
+                               for tracer 09: mesozooplankton
+ 1.0000E-06  Akt_bak(10)     Background vertical mixing coefficient (m2/s)
+                               for tracer 10: detritus
+ 1.0000E-06  Akt_bak(11)     Background vertical mixing coefficient (m2/s)
+                               for tracer 11: opal
+ 1.0000E-06  Akt_bak(12)     Background vertical mixing coefficient (m2/s)
+                               for tracer 12: PO4
+ 1.0000E-06  Akt_bak(13)     Background vertical mixing coefficient (m2/s)
+                               for tracer 13: oxygen
+ 1.0000E-06  Akt_bak(14)     Background vertical mixing coefficient (m2/s)
+                               for tracer 14: TIC
+ 1.0000E-06  Akt_bak(15)     Background vertical mixing coefficient (m2/s)
+                               for tracer 15: alkalinity
+ 1.0000E-06  Akt_bak(16)     Background vertical mixing coefficient (m2/s)
+                               for tracer 16: Chl1
+ 1.0000E-06  Akt_bak(17)     Background vertical mixing coefficient (m2/s)
+                               for tracer 17: Chl2
+ 3.0000E+01  Tnudg(03)       Nudging/relaxation time scale (days)
+                               for tracer 03: NO3
+ 3.0000E+01  Tnudg(04)       Nudging/relaxation time scale (days)
+                               for tracer 04: NH4
+ 3.0000E+01  Tnudg(05)       Nudging/relaxation time scale (days)
+                               for tracer 05: SiOH4
+ 3.0000E+01  Tnudg(06)       Nudging/relaxation time scale (days)
+                               for tracer 06: smallphytoplankton
+ 3.0000E+01  Tnudg(07)       Nudging/relaxation time scale (days)
+                               for tracer 07: diatom
+ 3.0000E+01  Tnudg(08)       Nudging/relaxation time scale (days)
+                               for tracer 08: microzooplankton
+ 3.0000E+01  Tnudg(09)       Nudging/relaxation time scale (days)
+                               for tracer 09: mesozooplankton
+ 3.0000E+01  Tnudg(10)       Nudging/relaxation time scale (days)
+                               for tracer 10: detritus
+ 3.0000E+01  Tnudg(11)       Nudging/relaxation time scale (days)
+                               for tracer 11: opal
+ 3.0000E+01  Tnudg(12)       Nudging/relaxation time scale (days)
+                               for tracer 12: PO4
+ 3.0000E+01  Tnudg(13)       Nudging/relaxation time scale (days)
+                               for tracer 13: oxygen
+ 3.0000E+01  Tnudg(14)       Nudging/relaxation time scale (days)
+                               for tracer 14: TIC
+ 3.0000E+01  Tnudg(15)       Nudging/relaxation time scale (days)
+                               for tracer 15: alkalinity
+ 3.0000E+01  Tnudg(16)       Nudging/relaxation time scale (days)
+                               for tracer 16: Chl1
+ 3.0000E+01  Tnudg(17)       Nudging/relaxation time scale (days)
+                               for tracer 17: Chl2
+          F  LtracerSrc(03)  Turning OFF point sources/Sink on tracer 03: NO3
+          F  LtracerSrc(04)  Turning OFF point sources/Sink on tracer 04: NH4
+          F  LtracerSrc(05)  Turning OFF point sources/Sink on tracer 05: SiOH4
+          F  LtracerSrc(06)  Turning OFF point sources/Sink on tracer 06: smallphytoplankton
+          F  LtracerSrc(07)  Turning OFF point sources/Sink on tracer 07: diatom
+          F  LtracerSrc(08)  Turning OFF point sources/Sink on tracer 08: microzooplankton
+          F  LtracerSrc(09)  Turning OFF point sources/Sink on tracer 09: mesozooplankton
+          F  LtracerSrc(10)  Turning OFF point sources/Sink on tracer 10: detritus
+          F  LtracerSrc(11)  Turning OFF point sources/Sink on tracer 11: opal
+          F  LtracerSrc(12)  Turning OFF point sources/Sink on tracer 12: PO4
+          F  LtracerSrc(13)  Turning OFF point sources/Sink on tracer 13: oxygen
+          F  LtracerSrc(14)  Turning OFF point sources/Sink on tracer 14: TIC
+          F  LtracerSrc(15)  Turning OFF point sources/Sink on tracer 15: alkalinity
+          F  LtracerSrc(16)  Turning OFF point sources/Sink on tracer 16: Chl1
+          F  LtracerSrc(17)  Turning OFF point sources/Sink on tracer 17: Chl2
+          T  Hout(idTvar)    Write out tracer 03: NO3
+          T  Hout(idTvar)    Write out tracer 04: NH4
+          T  Hout(idTvar)    Write out tracer 05: SiOH4
+          T  Hout(idTvar)    Write out tracer 06: smallphytoplankton
+          T  Hout(idTvar)    Write out tracer 07: diatom
+          T  Hout(idTvar)    Write out tracer 08: microzooplankton
+          T  Hout(idTvar)    Write out tracer 09: mesozooplankton
+          T  Hout(idTvar)    Write out tracer 10: detritus
+          T  Hout(idTvar)    Write out tracer 11: opal
+          T  Hout(idTvar)    Write out tracer 12: PO4
+          T  Hout(idTvar)    Write out tracer 13: oxygen
+          T  Hout(idTvar)    Write out tracer 14: TIC
+          T  Hout(idTvar)    Write out tracer 15: alkalinity
+          T  Hout(idTvar)    Write out tracer 16: Chl1
+          T  Hout(idTvar)    Write out tracer 17: Chl2
+
+          T  Aout(idTvar)    Write out averaged tracer 03: NO3
+          T  Aout(idTvar)    Write out averaged tracer 04: NH4
+          T  Aout(idTvar)    Write out averaged tracer 07: diatom
+          T  Aout(idTvar)    Write out averaged tracer 08: microzooplankton
+          T  Aout(idTvar)    Write out averaged tracer 10: detritus
+          T  Aout(idTvar)    Write out averaged tracer 12: PO4
+          T  Aout(idTvar)    Write out averaged tracer 13: oxygen
+          T  Aout(idTvar)    Write out averaged tracer 14: TIC
+
+
+ UMaine CoSiNE Model Parameters, Grid: 02
+ =================================
+
+          1  BioIter         Number of iterations for nonlinear convergence.
+ 2.0000E-01  reg1            Microzooplankton excretion rate to ammonium
+                               [1/day].
+ 2.0000E-01  reg2            Mesozooplankton excretion rate to ammonium [1/day].
+ 2.0000E+00  gmaxs1          Maximum specific growth rate of small phytoplankton
+                               [1/day].
+ 2.5000E+00  gmaxs2          Maximum specific growth rate of diatom [1/day].
+ 1.6000E+00  beta1           Microzooplankton maximum grazing rate [1/day].
+ 6.5000E-01  beta2           Mesozooplankton maximum grazing rate [1/day].
+ 5.0000E-01  akz1            Half saturation constant for microzooplankton
+                               grazing [mmol_N/m3].
+ 2.5000E-01  akz2            Half saturation constant for mesozooplankton
+                               grazing [mmol_N/m3].
+ 4.6000E-01  PARfrac         Fraction of shortwave radiation that is
+                               photosynthetically active (nondimensional).
+ 2.5000E-02  amaxs1          Initial slope of P-I curve of small
+                               phytoplankton [1/(Watts/m2)/day].
+ 2.5000E-02  amaxs2          Initial slope of P-I curve of large
+                               phytoplankton [1/(Watts/m2)/day].
+ 8.0000E+01  parsats1        PAR saturation onset parameter of
+                               small phytoplankton [Watts/m2].
+ 8.0000E+01  parsats2        PAR saturation onset parameter of diatom
+                               [Watts/m2].
+ 5.5900E+00  pis1            Ammonium inhibition parameter for small
+                               phytoplankton [mmol_N/m3].
+ 4.0000E+00  pis2            Ammonium inhibition parameter for diatom
+                               [mmol_N/m3].
+ 1.0000E+00  akno3s1         Half saturation concentration for nitrate
+                               uptake by small phytoplankton [mmol_N/m3].
+ 3.0000E+00  akno3s2         Half saturation concentration for nitrate
+                               uptake by diatom [mmol_N/m3].
+ 1.0000E-01  aknh4s1         Half saturation concentration for ammonium
+                               uptake by small phytoplankton [mmol_N/m3].
+ 3.0000E-01  aknh4s2         Half saturation concentration for ammonium
+                               uptake by diatom [mmol_N/m3].
+ 1.0000E-01  akpo4s1         Half saturation concentration for phosphate
+                               uptake by small phytoplankton [mmol_P/m3].
+ 2.0000E-01  akpo4s2         Half saturation concentration for phosphate
+                               uptake by diatom [mmol_P/m3].
+ 5.0000E+02  akco2s1         Half saturation concentration for co2
+                               uptake by small phytoplankton [mmol_C/m3].
+ 5.0000E+02  akco2s2         Half saturation concentration for co2
+                               uptake by diatom [mmol_C/m3].
+ 4.5000E+00  aksio4s2        Half saturation constant for silicate
+                               uptake by diatom [mmol_N/m3].
+ 3.0000E+01  akox            Half saturation constant for oxidation
+                                [mmol_O/m3].
+ 3.6000E-02  ak1             Light attenuation coefficient of water [1/m].
+ 1.1000E-01  ak2             Specific light attenuation coefficient for
+                               phytoplankton [1/m/(mmol_N/m3)].
+ 1.0000E-01  bgamma0         Mesozooplankton specific mortality rate [1/day].
+ 7.5000E-01  bgamma1         Grazing efficiency of microzooplankton
+                               [nondimensional].
+ 7.5000E-01  bgamma2          Grazing efficiency of mesozooplankton
+                               [nondimensional].
+ 2.0000E-01  bgamma3         Death rate of small phytoplankton [1/day].
+ 1.0000E-01  bgamma4         Death rate of large phytoplankton [1/day].
+ 2.0000E-01  bgamma5         Decay rate of detritus [1/day].
+ 2.0000E+00  bgamma6          
+ 2.5000E-01  bgamma7         Nitrafication rate [1/day].
+ 1.5000E+01  wsd             Sinking velocity of detritus [m/day].
+ 2.5000E+01  wsdsi           Sinking velocity of detritus silicate [m/day].
+ 1.0000E+00  wsp             Sinking velocity of large phytoplankton [m/day].
+ 3.8000E+02  pco2a           Air pCO2 [ppmv].
+ 1.2000E+00  si2n            Silicate to nitrogen ratio [mol_Si/mol_N].
+ 6.2500E-02  p2n             Phosphorus to nitrogen ratio [mol_P/mol_N].
+ 8.6250E+00  o2no            Oxygen to nitrate ratio [mol_O2/mol_NO3].
+ 6.6250E+00  o2nh            Oxygen to ammonium ratio [mol_O2/mol_NH4].
+ 7.3000E+00  c2n             Carbon to nitrogen ratio [mol_C/mol_N].
+ 7.0000E-01  ro5             Grazing preference for diatom [nondimensional].
+ 2.0000E-01  ro6             Grazing preference for mesozooplankton
+                               [nondimensional].
+ 1.0000E-01  ro7             Grazing preference for detritus [nondimensional].
+ 1.5768E+00  Chl2cs1_m       Chlorophyll to nitrogen ratio for sphy
+                               [mg_Chl/mmol_N].
+ 1.5768E+00  Chl2cs2_m       Chlorophyll to nitrogen ratio for diatom
+                               [mg_Chl/mmol_N].
+ 1.0000E+01  tnu4(03)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 03: NO3
+ 1.0000E+01  tnu4(04)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 04: NH4
+ 1.0000E+01  tnu4(05)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 05: SiOH4
+ 1.0000E+01  tnu4(06)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 06: smallphytoplankton
+ 1.0000E+01  tnu4(07)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 07: diatom
+ 1.0000E+01  tnu4(08)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 08: microzooplankton
+ 1.0000E+01  tnu4(09)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 09: mesozooplankton
+ 1.0000E+01  tnu4(10)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 10: detritus
+ 1.0000E+01  tnu4(11)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 11: opal
+ 1.0000E+01  tnu4(12)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 12: PO4
+ 1.0000E+01  tnu4(13)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 13: oxygen
+ 1.0000E+01  tnu4(14)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 14: TIC
+ 1.0000E+01  tnu4(15)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 15: alkalinity
+ 1.0000E+01  tnu4(16)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 16: Chl1
+ 1.0000E+01  tnu4(17)        NLM Horizontal, biharmonic mixing coefficient
+                               (m4/s) for tracer 17: Chl2
+ 1.0000E-06  Akt_bak(03)     Background vertical mixing coefficient (m2/s)
+                               for tracer 03: NO3
+ 1.0000E-06  Akt_bak(04)     Background vertical mixing coefficient (m2/s)
+                               for tracer 04: NH4
+ 1.0000E-06  Akt_bak(05)     Background vertical mixing coefficient (m2/s)
+                               for tracer 05: SiOH4
+ 1.0000E-06  Akt_bak(06)     Background vertical mixing coefficient (m2/s)
+                               for tracer 06: smallphytoplankton
+ 1.0000E-06  Akt_bak(07)     Background vertical mixing coefficient (m2/s)
+                               for tracer 07: diatom
+ 1.0000E-06  Akt_bak(08)     Background vertical mixing coefficient (m2/s)
+                               for tracer 08: microzooplankton
+ 1.0000E-06  Akt_bak(09)     Background vertical mixing coefficient (m2/s)
+                               for tracer 09: mesozooplankton
+ 1.0000E-06  Akt_bak(10)     Background vertical mixing coefficient (m2/s)
+                               for tracer 10: detritus
+ 1.0000E-06  Akt_bak(11)     Background vertical mixing coefficient (m2/s)
+                               for tracer 11: opal
+ 1.0000E-06  Akt_bak(12)     Background vertical mixing coefficient (m2/s)
+                               for tracer 12: PO4
+ 1.0000E-06  Akt_bak(13)     Background vertical mixing coefficient (m2/s)
+                               for tracer 13: oxygen
+ 1.0000E-06  Akt_bak(14)     Background vertical mixing coefficient (m2/s)
+                               for tracer 14: TIC
+ 1.0000E-06  Akt_bak(15)     Background vertical mixing coefficient (m2/s)
+                               for tracer 15: alkalinity
+ 1.0000E-06  Akt_bak(16)     Background vertical mixing coefficient (m2/s)
+                               for tracer 16: Chl1
+ 1.0000E-06  Akt_bak(17)     Background vertical mixing coefficient (m2/s)
+                               for tracer 17: Chl2
+ 3.0000E+01  Tnudg(03)       Nudging/relaxation time scale (days)
+                               for tracer 03: NO3
+ 3.0000E+01  Tnudg(04)       Nudging/relaxation time scale (days)
+                               for tracer 04: NH4
+ 3.0000E+01  Tnudg(05)       Nudging/relaxation time scale (days)
+                               for tracer 05: SiOH4
+ 3.0000E+01  Tnudg(06)       Nudging/relaxation time scale (days)
+                               for tracer 06: smallphytoplankton
+ 3.0000E+01  Tnudg(07)       Nudging/relaxation time scale (days)
+                               for tracer 07: diatom
+ 3.0000E+01  Tnudg(08)       Nudging/relaxation time scale (days)
+                               for tracer 08: microzooplankton
+ 3.0000E+01  Tnudg(09)       Nudging/relaxation time scale (days)
+                               for tracer 09: mesozooplankton
+ 3.0000E+01  Tnudg(10)       Nudging/relaxation time scale (days)
+                               for tracer 10: detritus
+ 3.0000E+01  Tnudg(11)       Nudging/relaxation time scale (days)
+                               for tracer 11: opal
+ 3.0000E+01  Tnudg(12)       Nudging/relaxation time scale (days)
+                               for tracer 12: PO4
+ 3.0000E+01  Tnudg(13)       Nudging/relaxation time scale (days)
+                               for tracer 13: oxygen
+ 3.0000E+01  Tnudg(14)       Nudging/relaxation time scale (days)
+                               for tracer 14: TIC
+ 3.0000E+01  Tnudg(15)       Nudging/relaxation time scale (days)
+                               for tracer 15: alkalinity
+ 3.0000E+01  Tnudg(16)       Nudging/relaxation time scale (days)
+                               for tracer 16: Chl1
+ 3.0000E+01  Tnudg(17)       Nudging/relaxation time scale (days)
+                               for tracer 17: Chl2
+          F  LtracerSrc(03)  Turning OFF point sources/Sink on tracer 03: NO3
+          F  LtracerSrc(04)  Turning OFF point sources/Sink on tracer 04: NH4
+          F  LtracerSrc(05)  Turning OFF point sources/Sink on tracer 05: SiOH4
+          F  LtracerSrc(06)  Turning OFF point sources/Sink on tracer 06: smallphytoplankton
+          F  LtracerSrc(07)  Turning OFF point sources/Sink on tracer 07: diatom
+          F  LtracerSrc(08)  Turning OFF point sources/Sink on tracer 08: microzooplankton
+          F  LtracerSrc(09)  Turning OFF point sources/Sink on tracer 09: mesozooplankton
+          F  LtracerSrc(10)  Turning OFF point sources/Sink on tracer 10: detritus
+          F  LtracerSrc(11)  Turning OFF point sources/Sink on tracer 11: opal
+          F  LtracerSrc(12)  Turning OFF point sources/Sink on tracer 12: PO4
+          F  LtracerSrc(13)  Turning OFF point sources/Sink on tracer 13: oxygen
+          F  LtracerSrc(14)  Turning OFF point sources/Sink on tracer 14: TIC
+          F  LtracerSrc(15)  Turning OFF point sources/Sink on tracer 15: alkalinity
+          F  LtracerSrc(16)  Turning OFF point sources/Sink on tracer 16: Chl1
+          F  LtracerSrc(17)  Turning OFF point sources/Sink on tracer 17: Chl2
+          T  Hout(idTvar)    Write out tracer 03: NO3
+          T  Hout(idTvar)    Write out tracer 04: NH4
+          T  Hout(idTvar)    Write out tracer 05: SiOH4
+          T  Hout(idTvar)    Write out tracer 06: smallphytoplankton
+          T  Hout(idTvar)    Write out tracer 07: diatom
+          T  Hout(idTvar)    Write out tracer 08: microzooplankton
+          T  Hout(idTvar)    Write out tracer 09: mesozooplankton
+          T  Hout(idTvar)    Write out tracer 10: detritus
+          T  Hout(idTvar)    Write out tracer 11: opal
+          T  Hout(idTvar)    Write out tracer 12: PO4
+          T  Hout(idTvar)    Write out tracer 13: oxygen
+          T  Hout(idTvar)    Write out tracer 14: TIC
+          T  Hout(idTvar)    Write out tracer 15: alkalinity
+          T  Hout(idTvar)    Write out tracer 16: Chl1
+          T  Hout(idTvar)    Write out tracer 17: Chl2
+
+          T  Aout(idTvar)    Write out averaged tracer 03: NO3
+          T  Aout(idTvar)    Write out averaged tracer 04: NH4
+          T  Aout(idTvar)    Write out averaged tracer 07: diatom
+          T  Aout(idTvar)    Write out averaged tracer 08: microzooplankton
+          T  Aout(idTvar)    Write out averaged tracer 10: detritus
+          T  Aout(idTvar)    Write out averaged tracer 12: PO4
+          T  Aout(idTvar)    Write out averaged tracer 13: oxygen
+          T  Aout(idTvar)    Write out averaged tracer 14: TIC
+
+ Lateral Boundary Conditions: NLM
+ ============================
+
+ Variable               Grid  West Edge    South Edge   East Edge    North Edge
+ ---------              ----  ----------   ----------   ----------   ----------
+
+ zeta                     1   Closed       Chapman Imp  Chapman Imp  Chapman Imp
+                          2   Nested       Nested       Nested       Nested
+
+ ubar                     1   Closed       Flather      Flather      Flather
+                          2   Nested       Nested       Nested       Nested
+
+ vbar                     1   Closed       Flather      Flather      Flather
+                          2   Nested       Nested       Nested       Nested
+
+ u                        1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ v                        1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ temp                     1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ salt                     1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ NO3                      1   Closed       Rad + Nud    Rad + Nud    Closed
+                          2   Nested       Nested       Nested       Nested
+
+ NH4                      1   Closed       Rad + Nud    Rad + Nud    Closed
+                          2   Nested       Nested       Nested       Nested
+
+ SiOH4                    1   Closed       Rad + Nud    Rad + Nud    Closed
+                          2   Nested       Nested       Nested       Nested
+
+ smallphytoplankton       1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ diatom                   1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ microzooplankton         1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ mesozooplankton          1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ detritus                 1   Closed       Rad + Nud    Rad + Nud    Closed
+                          2   Nested       Nested       Nested       Nested
+
+ opal                     1   Closed       Rad + Nud    Rad + Nud    Closed
+                          2   Nested       Nested       Nested       Nested
+
+ PO4                      1   Closed       Rad + Nud    Rad + Nud    Closed
+                          2   Nested       Nested       Nested       Nested
+
+ oxygen                   1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ TIC                      1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ alkalinity               1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Nested       Nested       Nested       Nested
+
+ Chl1                     1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Closed       Closed       Closed       Closed
+
+ Chl2                     1   Closed       Rad + Nud    Rad + Nud    Rad + Nud
+                          2   Closed       Closed       Closed       Closed
+
+ tke                      1   Closed       Gradient     Gradient     Gradient
+                          2   Nested       Nested       Nested       Nested
+
+ Activated C-preprocessing Options:
+
+ BYE24BIO15          BohaiSea-YellowSea-EastChinaSea(1/24 degree) simulations
+ ADD_FSOBC           Adding tidal elevation to processed OBC data.
+ ADD_M2OBC           Adding tidal currents to processed OBC data.
+ ANA_BPFLUX          Analytical bottom passive tracers fluxes.
+ ANA_BSFLUX          Analytical kinematic bottom salinity flux.
+ ANA_BTFLUX          Analytical kinematic bottom temperature flux.
+ ANA_SPFLUX          Analytical surface passive tracer fluxes.
+ ASSUMED_SHAPE       Using assumed-shape arrays.
+ AVERAGES            Writing out time-averaged nonlinear model fields.
+ CANUTO_A            Canuto A-stability function formulation.
+ CURVGRID            Orthogonal curvilinear grid.
+ DIFF_3DCOEF         Horizontal, time-dependent 3D diffusion coefficient.
+ DIFF_GRID           Horizontal diffusion coefficient scaled by grid size.
+ DJ_GRADPS           Parabolic Splines density Jacobian (Shchepetkin, 2002).
+ DOUBLE_PRECISION    Double precision arithmetic.
+ GLS_MIXING          Generic Length-Scale turbulence closure.
+ LIMIT_BSTRESS       Limit bottom stress to maintain bottom velocity direction.
+ MASKING             Land/Sea masking.
+ MIX_GEO_TS          Mixing of tracers along geopotential surfaces.
+ MIX_S_TS            Mixing of tracers along constant S-surfaces.
+ MIX_S_UV            Mixing of momentum along constant S-surfaces.
+ MPI                 MPI distributed-memory configuration.
+ NESTING             Nesting grids: Composite and Refinement.
+ NONLINEAR           Nonlinear Model.
+ NONLIN_EOS          Nonlinear Equation of State for seawater.
+ NO_LBC_ATT          Not checking NetCDF global attribute NLM_LBC during restart.
+ N2S2_HORAVG         Horizontal smoothing of buoyancy and shear.
+ !ONE_WAY            Two-way nesting in refinement grids.
+ PERFECT_RESTART     Processing perfect restart variables.
+ POWER_LAW           Power-law shape time-averaging barotropic filter.
+ QCORRECTION         Surface net heat flux correction.
+ K_GSCHEME           Third-order upstream advection of TKE fields.
+ RADIATION_2D        Use tangential phase speed in radiation conditions.
+ RAMP_TIDES          Ramping tidal forcing for one day.
+ !RST_SINGLE         Double precision fields in restart NetCDF file.
+ SALINITY            Using salinity.
+ SRELAXATION         Surface salinity relaxation as surface flux.
+ SOLAR_SOURCE        Solar Radiation Source Term.
+ SOLVE3D             Solving 3D Primitive Equations.
+ SPHERICAL           Spherical grid configuration.
+ SSH_TIDES           Add tidal elevation to SSH climatology.
+ TS_C4HADVECTION     Fourth-order centered horizontal advection of tracers.
+ TS_C4VADVECTION     Fourth-order centered vertical advection of tracers.
+ TS_U3ADV_SPLIT      Split third-order upstream advection of tracers.
+ TS_DIF4             Biharmonic mixing of tracers.
+ UV_ADV              Advection of momentum.
+ UV_COR              Coriolis term.
+ UV_U3HADVECTION     Third-order upstream horizontal advection of 3D momentum.
+ UV_C4VADVECTION     Fourth-order centered vertical advection of momentum.
+ UV_QDRAG            Quadratic bottom stress.
+ UV_TIDES            Add tidal currents to 2D momentum climatologies.
+ UV_VIS2             Harmonic mixing of momentum.
+ VAR_RHO_2D          Variable density barotropic mode.
+ VISC_GRID           Horizontal viscosity coefficient scaled by grid size.
+ WET_DRY             Wetting and drying activated.
+
+ CHECKADJ - use caution when activating: TS_U3ADV_SPLIT
+            REASON: stability problems, WARNING.
+
+ Process Information:
+
+ Node # 11 (pid=   21872) is active.
+ Node # 43 (pid=   16884) is active.
+ Node #  0 (pid=   21854) is active.
+ Node # 15 (pid=   21886) is active.
+ Node #  7 (pid=   21864) is active.
+ Node # 27 (pid=    8219) is active.
+ Node # 31 (pid=    8231) is active.
+ Node # 23 (pid=    8208) is active.
+ Node # 59 (pid=   17157) is active.
+ Node # 63 (pid=   17169) is active.
+ Node # 55 (pid=   17147) is active.
+ Node # 47 (pid=   16895) is active.
+ Node # 39 (pid=   16873) is active.
+ Node # 29 (pid=    8225) is active.
+ Node #  3 (pid=   21857) is active.
+ Node # 30 (pid=    8228) is active.
+ Node # 51 (pid=   17143) is active.
+ Node # 61 (pid=   17164) is active.
+ Node # 19 (pid=    8204) is active.
+ Node # 35 (pid=   16869) is active.
+ Node # 17 (pid=    8202) is active.
+ Node # 62 (pid=   17167) is active.
+ Node # 57 (pid=   17151) is active.
+ Node # 25 (pid=    8213) is active.
+ Node # 49 (pid=   17141) is active.
+ Node # 16 (pid=    8201) is active.
+ Node # 48 (pid=   17140) is active.
+ Node # 33 (pid=   16867) is active.
+ Node # 41 (pid=   16878) is active.
+ Node # 22 (pid=    8207) is active.
+ Node # 45 (pid=   16890) is active.
+ Node # 26 (pid=    8216) is active.
+ Node #  1 (pid=   21855) is active.
+ Node # 32 (pid=   16866) is active.
+ Node # 24 (pid=    8210) is active.
+ Node #  9 (pid=   21867) is active.
+ Node #  5 (pid=   21861) is active.
+ Node # 13 (pid=   21879) is active.
+ Node # 46 (pid=   16893) is active.
+ Node # 21 (pid=    8206) is active.
+ Node # 58 (pid=   17155) is active.
+ Node # 14 (pid=   21882) is active.
+ Node #  6 (pid=   21863) is active.
+ Node #  8 (pid=   21865) is active.
+ Node #  2 (pid=   21856) is active.
+ Node #  4 (pid=   21858) is active.
+ Node # 10 (pid=   21869) is active.
+ Node # 12 (pid=   21874) is active.
+ Node # 34 (pid=   16868) is active.
+ Node # 28 (pid=    8223) is active.
+ Node # 56 (pid=   17149) is active.
+ Node #  9 (pid=   21867) is active.
+ Node # 13 (pid=   21879) is active.
+ Node #  1 (pid=   21855) is active.
+ Node #  5 (pid=   21861) is active.
+ Node # 15 (pid=   21886) is active.
+ Node #  7 (pid=   21864) is active.
+ Node # 11 (pid=   21872) is active.
+ Node #  3 (pid=   21857) is active.
+ Node # 40 (pid=   16875) is active.
+ Node # 18 (pid=    8203) is active.
+ Node # 53 (pid=   17145) is active.
+ Node # 36 (pid=   16870) is active.
+ Node # 20 (pid=    8205) is active.
+ Node # 54 (pid=   17146) is active.
+ Node # 42 (pid=   16881) is active.
+ Node # 25 (pid=    8213) is active.
+ Node # 60 (pid=   17161) is active.
+ Node # 14 (pid=   21882) is active.
+ Node #  2 (pid=   21856) is active.
+ Node #  6 (pid=   21863) is active.
+ Node #  0 (pid=   21854) is active.
+ Node #  8 (pid=   21865) is active.
+ Node #  4 (pid=   21858) is active.
+ Node # 12 (pid=   21874) is active.
+ Node # 10 (pid=   21869) is active.
+ Node # 37 (pid=   16871) is active.
+ Node # 17 (pid=    8202) is active.
+ Node # 50 (pid=   17142) is active.
+ Node # 38 (pid=   16872) is active.
+ Node # 21 (pid=    8206) is active.
+ Node # 52 (pid=   17144) is active.
+ Node # 44 (pid=   16887) is active.
+ Node # 29 (pid=    8225) is active.
+ Node # 53 (pid=   17145) is active.
+ Node # 45 (pid=   16890) is active.
+ Node # 23 (pid=    8208) is active.
+ Node # 57 (pid=   17151) is active.
+ Node # 37 (pid=   16871) is active.
+ Node # 31 (pid=    8231) is active.
+ Node # 49 (pid=   17141) is active.
+ Node # 41 (pid=   16878) is active.
+ Node # 27 (pid=    8219) is active.
+ Node # 61 (pid=   17164) is active.
+ Node # 33 (pid=   16867) is active.
+ Node # 19 (pid=    8204) is active.
+ Node # 55 (pid=   17147) is active.
+ Node # 47 (pid=   16895) is active.
+ Node # 26 (pid=    8216) is active.
+ Node # 63 (pid=   17169) is active.
+ Node # 39 (pid=   16873) is active.
+ Node # 30 (pid=    8228) is active.
+ Node # 59 (pid=   17157) is active.
+ Node # 35 (pid=   16869) is active.
+ Node # 22 (pid=    8207) is active.
+ Node # 51 (pid=   17143) is active.
+ Node # 43 (pid=   16884) is active.
+ Node # 28 (pid=    8223) is active.
+ Node # 54 (pid=   17146) is active.
+ Node # 46 (pid=   16893) is active.
+ Node # 18 (pid=    8203) is active.
+ Node # 58 (pid=   17155) is active.
+ Node # 38 (pid=   16872) is active.
+ Node # 24 (pid=    8210) is active.
+ Node # 56 (pid=   17149) is active.
+ Node # 40 (pid=   16875) is active.
+ Node # 20 (pid=    8205) is active.
+ Node # 62 (pid=   17167) is active.
+ Node # 42 (pid=   16881) is active.
+ Node # 16 (pid=    8201) is active.
+ Node # 52 (pid=   17144) is active.
+ Node # 34 (pid=   16868) is active.
+ Node # 60 (pid=   17161) is active.
+ Node # 36 (pid=   16870) is active.
+ Node # 50 (pid=   17142) is active.
+ Node # 32 (pid=   16866) is active.
+ Node # 48 (pid=   17140) is active.
+ Node # 44 (pid=   16887) is active.
+
+ INITIAL: Configuring and initializing forward nonlinear model ...
+ *******
+
+ Vertical S-coordinate System, Grid 01:
+
+ level   S-coord     Cs-curve   Z   at hmin       at hc    half way     at hmax
+
+    34   0.0000000  -0.0000000       -0.000       0.000      -0.000      -0.000
+    33  -0.0294118  -0.0003868       -0.236      -0.235      -1.008      -1.779
+    32  -0.0588235  -0.0008116       -0.472      -0.471      -2.091      -3.710
+    31  -0.0882353  -0.0013014       -0.708      -0.706      -3.305      -5.901
+    30  -0.1176471  -0.0018906       -0.945      -0.941      -4.717      -8.488
+    29  -0.1470588  -0.0026239       -1.182      -1.176      -6.416     -11.651
+    28  -0.1764706  -0.0035619       -1.419      -1.412      -8.525     -15.631
+    27  -0.2058824  -0.0047876       -1.657      -1.647     -11.208     -20.759
+    26  -0.2352941  -0.0064147       -1.895      -1.882     -14.693     -27.490
+    25  -0.2647059  -0.0085988       -2.135      -2.118     -19.289     -36.444
+    24  -0.2941176  -0.0115485       -2.376      -2.353     -25.415     -48.455
+    23  -0.3235294  -0.0155342       -2.619      -2.588     -33.610     -64.601
+    22  -0.3529412  -0.0208847       -2.865      -2.824     -44.530     -86.195
+    21  -0.3823529  -0.0279602       -3.115      -3.059     -58.895    -114.676
+    20  -0.4117647  -0.0370840       -3.368      -3.294     -77.351    -151.334
+    19  -0.4411765  -0.0484332       -3.626      -3.529    -100.250    -196.875
+    18  -0.4705882  -0.0619206       -3.889      -3.765    -127.420    -250.952
+    17  -0.5000000  -0.0771529       -4.154      -4.000    -158.074    -311.994
+    16  -0.5294118  -0.0935402       -4.422      -4.235    -191.035    -377.648
+    15  -0.5588235  -0.1105418       -4.692      -4.471    -225.223    -445.753
+    14  -0.5882353  -0.1279138       -4.962      -4.706    -260.150    -515.338
+    13  -0.6176471  -0.1458253       -5.233      -4.941    -296.154    -587.076
+    12  -0.6470588  -0.1648270       -5.506      -5.176    -334.336    -663.166
+    11  -0.6764706  -0.1857498       -5.783      -5.412    -376.354    -746.925
+    10  -0.7058824  -0.2096161       -6.066      -5.647    -424.250    -842.435
+     9  -0.7352941  -0.2376006       -6.358      -5.882    -480.371    -954.384
+     8  -0.7647059  -0.2710383       -6.660      -6.118    -547.381   -1088.103
+     7  -0.7941176  -0.3114674       -6.976      -6.353    -628.353   -1249.731
+     6  -0.8235294  -0.3606941       -7.310      -6.588    -726.894   -1446.479
+     5  -0.8529412  -0.4208739       -7.665      -6.824    -847.309   -1686.952
+     4  -0.8823529  -0.4946098       -8.048      -7.059    -994.795   -1981.541
+     3  -0.9117647  -0.5850676       -8.464      -7.294   -1175.674   -2342.884
+     2  -0.9411765  -0.6961150       -8.922      -7.529   -1397.671   -2786.421
+     1  -0.9705882  -0.8324892       -9.430      -7.765   -1670.246   -3331.062
+     0  -1.0000000  -1.0000000      -10.000      -8.000   -2005.000   -4000.000
+
+ Vertical S-coordinate System, Grid 02:
+
+ level   S-coord     Cs-curve   Z   at hmin       at hc    half way     at hmax
+
+    34   0.0000000  -0.0000000       -0.000       0.000      -0.000      -0.000
+    33  -0.0294118  -0.0003868       -0.601      -0.235      -1.190      -1.779
+    32  -0.0588235  -0.0008116       -1.238      -0.471      -2.474      -3.710
+    31  -0.0882353  -0.0013014       -1.936      -0.706      -3.919      -5.901
+    30  -0.1176471  -0.0018906       -2.728      -0.941      -5.608      -8.488
+    29  -0.1470588  -0.0026239       -3.656      -1.176      -7.654     -11.651
+    28  -0.1764706  -0.0035619       -4.778      -1.412     -10.205     -15.631
+    27  -0.2058824  -0.0047876       -6.172      -1.647     -13.465     -20.759
+    26  -0.2352941  -0.0064147       -7.945      -1.882     -17.717     -27.490
+    25  -0.2647059  -0.0085988      -10.245      -2.118     -23.344     -36.444
+    24  -0.2941176  -0.0115485      -13.268      -2.353     -30.861     -48.454
+    23  -0.3235294  -0.0155342      -17.270      -2.588     -40.935     -64.600
+    22  -0.3529412  -0.0208847      -22.562      -2.824     -54.378     -86.194
+    21  -0.3823529  -0.0279602      -29.485      -3.059     -72.080    -114.674
+    20  -0.4117647  -0.0370840      -38.343      -3.294     -94.837    -151.332
+    19  -0.4411765  -0.0484332      -49.305      -3.529    -123.089    -196.872
+    18  -0.4705882  -0.0619206      -62.287      -3.765    -156.618    -250.949
+    17  -0.5000000  -0.0771529      -76.919      -4.000    -194.455    -311.991
+    16  -0.5294118  -0.0935402      -92.642      -4.235    -235.143    -377.643
+    15  -0.5588235  -0.1105418     -108.946      -4.471    -277.347    -445.748
+    14  -0.5882353  -0.1279138     -125.600      -4.706    -320.466    -515.331
+    13  -0.6176471  -0.1458253     -142.764      -4.941    -364.916    -587.069
+    12  -0.6470588  -0.1648270     -160.959      -5.176    -412.058    -663.158
+    11  -0.6764706  -0.1857498     -180.969      -5.412    -463.942    -746.916
+    10  -0.7058824  -0.2096161     -203.761      -5.647    -523.093    -842.425
+     9  -0.7352941  -0.2376006     -230.445      -5.882    -592.408    -954.372
+     8  -0.7647059  -0.2710383     -262.283      -6.118    -675.186   -1088.089
+     7  -0.7941176  -0.3114674     -300.729      -6.353    -775.222   -1249.716
+     6  -0.8235294  -0.3606941     -347.489      -6.588    -896.975   -1446.462
+     5  -0.8529412  -0.4208739     -404.602      -6.824   -1045.767   -1686.932
+     4  -0.8823529  -0.4946098     -474.527      -7.059   -1228.022   -1981.517
+     3  -0.9117647  -0.5850676     -560.256      -7.294   -1451.556   -2342.855
+     2  -0.9411765  -0.6961150     -665.445      -7.529   -1725.916   -2786.387
+     1  -0.9705882  -0.8324892     -794.571      -7.765   -2062.796   -3331.021
+     0  -1.0000000  -1.0000000     -953.125      -8.000   -2476.538   -3999.951
+
+ Time Splitting Weights for Grid 01:    ndtfast =  30    nfast =  42
+ ==================================
+
+    Primary            Secondary            Accumulated to Current Step
+
+  1-0.0008094437383769 0.0333333333333333-0.0008094437383769 0.0333333333333333
+  2-0.0014053566728197 0.0333603147912792-0.0022148004111966 0.0666936481246126
+  3-0.0017877524645903 0.0334071600137066-0.0040025528757869 0.1001008081383191
+  4-0.0019566842408176 0.0334667517625262-0.0059592371166046 0.1335675599008453
+  5-0.0019122901320372 0.0335319745705535-0.0078715272486418 0.1670995344713988
+  6-0.0016548570247459 0.0335957175749547-0.0095263842733877 0.2006952520463536
+  7-0.0011849025289723 0.0336508794757796-0.0107112868023600 0.2343461315221331
+  8-0.0005032751608631 0.0336903762267453-0.0112145619632232 0.2680365077488784
+  9 0.0003887272597151 0.0337071520654408-0.0108258347035081 0.3017436598143192
+ 10 0.0014892209965583 0.0336941944901169-0.0093366137069498 0.3354378543044362
+ 11 0.0027955815694920 0.0336445537902317-0.0065410321374578 0.3690824080946679
+ 12 0.0043042707117221 0.0335513677379153-0.0022367614257356 0.4026337758325831
+ 13 0.0060106451121704 0.0334078920475245 0.0037738836864348 0.4360416678801076
+ 14 0.0079087469427945 0.0332075372104522 0.0116826306292293 0.4692492050905598
+ 15 0.0099910761708920 0.0329439123123590 0.0216737068001213 0.5021931174029188
+ 16 0.0122483446563884 0.0326108764399960 0.0339220514565097 0.5348039938429148
+ 17 0.0146692120341107 0.0322025982847830 0.0485912634906204 0.5670065921276978
+ 18 0.0172400033810439 0.0317136245503127 0.0658312668716643 0.5987202166780105
+ 19 0.0199444086685725 0.0311389577709445 0.0857756755402368 0.6298591744489550
+ 20 0.0227631639997064 0.0304741441486588 0.1085388395399432 0.6603333185976138
+ 21 0.0256737146312911 0.0297153720153352 0.1342125541712342 0.6900486906129490
+ 22 0.0286498597812016 0.0288595815276255 0.1628624139524359 0.7189082721405746
+ 23 0.0316613792205220 0.0279045862015855 0.1945237931729578 0.7468128583421600
+ 24 0.0346736416507075 0.0268492068942347 0.2291974348236653 0.7736620652363948
+ 25 0.0376471948657328 0.0256934188392112 0.2668446296893981 0.7993554840756060
+ 26 0.0405373376992232 0.0244385123436867 0.3073819673886213 0.8237939964192927
+ 27 0.0432936737565710 0.0230872677537126 0.3506756411451924 0.8468812641730054
+ 28 0.0458596469320356 0.0216441452951603 0.3965352880772280 0.8685254094681656
+ 29 0.0481720587108284 0.0201154903974257 0.4447073467880565 0.8886408998655914
+ 30 0.0501605672561820 0.0185097551070648 0.4948679140442384 0.9071506549726561
+ 31 0.0517471682814030 0.0168377361985254 0.5466150823256415 0.9239883911711815
+ 32 0.0528456577069106 0.0151128305891453 0.5994607400325521 0.9391012217603267
+ 33 0.0533610761022577 0.0133513086655816 0.6528218161348098 0.9524525304259084
+ 34 0.0531891349131379 0.0115726061288397 0.7060109510479478 0.9640251365547481
+ 35 0.0522156244733761 0.0097996349650684 0.7582265755213239 0.9738247715198165
+ 36 0.0503158038019030 0.0080591141492892 0.8085423793232269 0.9818838856691057
+ 37 0.0473537721847153 0.0063819206892258 0.8558961515079423 0.9882658063583315
+ 38 0.0431818225418188 0.0048034616164019 0.8990779740497611 0.9930692679747334
+ 39 0.0376397765791564 0.0033640675316746 0.9367177506289175 0.9964333355064080
+ 40 0.0305543017255206 0.0021094083123694 0.9672720523544381 0.9985427438187774
+ 41 0.0217382098544504 0.0010909315881854 0.9890102622088885 0.9996336754069628
+ 42 0.0109897377911118 0.0003663245930371 1.0000000000000004 0.9999999999999999
+
+ ndtfast, nfast =   30  42   nfast/ndtfast =  1.40000
+
+ Centers of gravity and integrals (values must be 1, 1, approx 1/2, 1, 1):
+
+    1.000000000000 1.047601458608 0.523800729304 1.000000000000 1.000000000000
+
+ Power filter parameters, Fgamma, gamma =  0.28400   0.18933
+
+ Time Splitting Weights for Grid 02:    ndtfast =  30    nfast =  42
+ ==================================
+
+    Primary            Secondary            Accumulated to Current Step
+
+  1-0.0008094437383769 0.0333333333333333-0.0008094437383769 0.0333333333333333
+  2-0.0014053566728197 0.0333603147912792-0.0022148004111966 0.0666936481246126
+  3-0.0017877524645903 0.0334071600137066-0.0040025528757869 0.1001008081383191
+  4-0.0019566842408176 0.0334667517625262-0.0059592371166046 0.1335675599008453
+  5-0.0019122901320372 0.0335319745705535-0.0078715272486418 0.1670995344713988
+  6-0.0016548570247459 0.0335957175749547-0.0095263842733877 0.2006952520463536
+  7-0.0011849025289723 0.0336508794757796-0.0107112868023600 0.2343461315221331
+  8-0.0005032751608631 0.0336903762267453-0.0112145619632232 0.2680365077488784
+  9 0.0003887272597151 0.0337071520654408-0.0108258347035081 0.3017436598143192
+ 10 0.0014892209965583 0.0336941944901169-0.0093366137069498 0.3354378543044362
+ 11 0.0027955815694920 0.0336445537902317-0.0065410321374578 0.3690824080946679
+ 12 0.0043042707117221 0.0335513677379153-0.0022367614257356 0.4026337758325831
+ 13 0.0060106451121704 0.0334078920475245 0.0037738836864348 0.4360416678801076
+ 14 0.0079087469427945 0.0332075372104522 0.0116826306292293 0.4692492050905598
+ 15 0.0099910761708920 0.0329439123123590 0.0216737068001213 0.5021931174029188
+ 16 0.0122483446563884 0.0326108764399960 0.0339220514565097 0.5348039938429148
+ 17 0.0146692120341107 0.0322025982847830 0.0485912634906204 0.5670065921276978
+ 18 0.0172400033810439 0.0317136245503127 0.0658312668716643 0.5987202166780105
+ 19 0.0199444086685725 0.0311389577709445 0.0857756755402368 0.6298591744489550
+ 20 0.0227631639997064 0.0304741441486588 0.1085388395399432 0.6603333185976138
+ 21 0.0256737146312911 0.0297153720153352 0.1342125541712342 0.6900486906129490
+ 22 0.0286498597812016 0.0288595815276255 0.1628624139524359 0.7189082721405746
+ 23 0.0316613792205220 0.0279045862015855 0.1945237931729578 0.7468128583421600
+ 24 0.0346736416507075 0.0268492068942347 0.2291974348236653 0.7736620652363948
+ 25 0.0376471948657328 0.0256934188392112 0.2668446296893981 0.7993554840756060
+ 26 0.0405373376992232 0.0244385123436867 0.3073819673886213 0.8237939964192927
+ 27 0.0432936737565710 0.0230872677537126 0.3506756411451924 0.8468812641730054
+ 28 0.0458596469320356 0.0216441452951603 0.3965352880772280 0.8685254094681656
+ 29 0.0481720587108284 0.0201154903974257 0.4447073467880565 0.8886408998655914
+ 30 0.0501605672561820 0.0185097551070648 0.4948679140442384 0.9071506549726561
+ 31 0.0517471682814030 0.0168377361985254 0.5466150823256415 0.9239883911711815
+ 32 0.0528456577069106 0.0151128305891453 0.5994607400325521 0.9391012217603267
+ 33 0.0533610761022577 0.0133513086655816 0.6528218161348098 0.9524525304259084
+ 34 0.0531891349131379 0.0115726061288397 0.7060109510479478 0.9640251365547481
+ 35 0.0522156244733761 0.0097996349650684 0.7582265755213239 0.9738247715198165
+ 36 0.0503158038019030 0.0080591141492892 0.8085423793232269 0.9818838856691057
+ 37 0.0473537721847153 0.0063819206892258 0.8558961515079423 0.9882658063583315
+ 38 0.0431818225418188 0.0048034616164019 0.8990779740497611 0.9930692679747334
+ 39 0.0376397765791564 0.0033640675316746 0.9367177506289175 0.9964333355064080
+ 40 0.0305543017255206 0.0021094083123694 0.9672720523544381 0.9985427438187774
+ 41 0.0217382098544504 0.0010909315881854 0.9890102622088885 0.9996336754069628
+ 42 0.0109897377911118 0.0003663245930371 1.0000000000000004 0.9999999999999999
+
+ ndtfast, nfast =   30  42   nfast/ndtfast =  1.40000
+
+ Centers of gravity and integrals (values must be 1, 1, approx 1/2, 1, 1):
+
+    1.000000000000 1.047601458608 0.523800729304 1.000000000000 1.000000000000
+
+ Power filter parameters, Fgamma, gamma =  0.28400   0.18933
+
+ Metrics information for Grid 01:
+ ===============================
+
+ Minimum X-grid spacing, DXmin =  8.17237544E+00 km
+ Maximum X-grid spacing, DXmax =  9.25542850E+00 km
+ Minimum Y-grid spacing, DYmin =  8.18075362E+00 km
+ Maximum Y-grid spacing, DYmax =  9.25518871E+00 km
+ Minimum Z-grid spacing, DZmin =  2.36067642E-01 m
+ Maximum Z-grid spacing, DZmax =  6.68938420E+02 m
+
+ Minimum barotropic Courant Number =  5.04472321E-03
+ Maximum barotropic Courant Number =  1.12818375E-01
+ Maximum Coriolis   Courant Number =  6.84194501E-03
+
+ Horizontal mixing scaled by grid size, GRDMAX =  9.25530860E+00 km
+
+ Minimum horizontal diffusion coefficient =  4.55544900E+09 m4/s
+ Maximum horizontal diffusion coefficient =  6.60680466E+09 m4/s
+
+ Metrics information for Grid 02:
+ ===============================
+
+ Minimum X-grid spacing, DXmin =  1.74123264E+00 km
+ Maximum X-grid spacing, DXmax =  1.78137320E+00 km
+ Minimum Y-grid spacing, DYmin =  1.74199610E+00 km
+ Maximum Y-grid spacing, DYmax =  1.78155968E+00 km
+ Minimum Z-grid spacing, DZmin =  5.39141222E-01 m
+ Maximum Z-grid spacing, DZmax =  6.68935966E+02 m
+
+ Minimum barotropic Courant Number =  4.77339842E-02
+ Maximum barotropic Courant Number =  1.06201100E-01
+ Maximum Coriolis   Courant Number =  9.94925511E-04
+
+ Horizontal mixing scaled by grid size, GRDMAX =  1.78141674E+00 km
+
+ Minimum horizontal diffusion coefficient =  4.40366412E+07 m4/s
+ Maximum horizontal diffusion coefficient =  4.71102424E+07 m4/s
+
+ Refined Nested Grid(s) Information: 
+ ==================================
+
+ Refined    Donor   Refined   Timestep   Refined
+  Grid      Grid    Scale      Ratio   Timesteps
+
+    02        01       05      5.00000      05
+
+ WARNING: Usually the number of Refined Timesteps must be the same
+          as the Refined Scale for numerical stability.
+
+
+ NLM: GET_STATE - Read state initial conditions,                   0001-01-01 00:00:00.00
+                   (Grid 01, t = 0.0000, File: SCS_rst_year4_half2_ini_Chl12.nc, Rec=0001, Index=1)
+                - free-surface
+                   (Min = -8.94081612E-01 Max =  1.99465299E+00)
+                - vertically integrated u-momentum component
+                   (Min = -1.01196026E+00 Max =  6.79072654E-01)
+                - vertically integrated v-momentum component
+                   (Min = -1.19685771E+00 Max =  9.75187987E-01)
+                - u-momentum component
+                   (Min = -1.65981098E+00 Max =  1.30481490E+00)
+                - v-momentum component
+                   (Min = -1.81468293E+00 Max =  1.76370166E+00)
+                - potential temperature
+                   (Min =  1.11394919E+00 Max =  3.17437237E+01)
+                - salinity
+                   (Min =  2.75283188E+01 Max =  3.57349548E+01)
+                - nitrate concentration
+                   (Min = -3.18184258E+01 Max =  2.78322222E+02)
+                - ammonium concentration
+                   (Min = -7.88965951E-01 Max =  1.15255586E+01)
+                - silicate concentration
+                   (Min = -1.10399032E+00 Max =  3.54656727E+02)
+                - small phytoplankton biomass
+                   (Min = -4.65552151E-01 Max =  5.69808227E+00)
+                - diatom biomass
+                   (Min = -1.23997062E+00 Max =  7.83170423E+00)
+                - microzooplankton biomass
+                   (Min = -1.75852430E-01 Max =  1.76550624E+00)
+                - mesozooplankton biomass
+                   (Min = -5.47756094E-01 Max =  3.03602675E+00)
+                - detritus concentration
+                   (Min = -1.98968650E+00 Max =  3.43548355E+01)
+                - particulate organic silica concentration
+                   (Min = -4.01003003E+00 Max =  3.45659757E+01)
+                - phosphate concentration
+                   (Min = -1.76948995E+00 Max =  1.76361732E+01)
+                - dissolved oxygen concentration
+                   (Min =  5.99413217E+01 Max =  4.02308437E+02)
+                - total inorganic carbon
+                   (Min =  2.08570000E+03 Max =  2.08570000E+03)
+                - total alkalinity
+                   (Min =  2.25210000E+03 Max =  2.25210000E+03)
+                - Chlorophyll for Sphy
+                   (Min =  0.00000000E+00 Max =  0.00000000E+00)
+                - Chlorophyll for diatom
+                   (Min =  0.00000000E+00 Max =  0.00000000E+00)
+                - vertical viscosity coefficient
+                   (Min =  0.00000000E+00 Max =  4.94837555E+00)
+                - temperature vertical diffusion coefficient
+                   (Min =  0.00000000E+00 Max =  7.49352143E+00)
+                - salinity vertical diffusion coefficient
+                   (Min =  0.00000000E+00 Max =  7.49352143E+00)
+
+ NLM: GET_STATE - Read state initial conditions,                   0001-01-01 00:00:00.00
+                   (Grid 02, t = 0.0000, File: Dongsha60_ini_from_SCS_rst_year4_half2.nc, Rec=0001, Index=1)
+                - free-surface
+                   (Min =  4.32131627E-01 Max =  7.36725673E-01)
+                - vertically integrated u-momentum component
+                   (Min = -1.90733086E-01 Max =  6.81691423E-02)
+                - vertically integrated v-momentum component
+                   (Min = -1.05863507E-01 Max =  1.33345199E-01)
+                - u-momentum component
+                   (Min = -8.70040475E-01 Max =  3.59840743E-01)
+                - v-momentum component
+                   (Min = -3.96597740E-01 Max =  3.47836549E-01)
+                - potential temperature
+                   (Min =  2.06396814E+00 Max =  2.63886020E+01)
+                - salinity
+                   (Min =  3.35097608E+01 Max =  3.46642378E+01)
+                - nitrate concentration
+                   (Min =  8.44678577E-01 Max =  4.03470220E+01)
+                - ammonium concentration
+                   (Min =  5.88213489E-04 Max =  5.09557589E-01)
+                - silicate concentration
+                   (Min =  4.18035742E+00 Max =  1.62211388E+02)
+                - small phytoplankton biomass
+                   (Min = -1.87664974E-01 Max =  1.33246541E+00)
+                - diatom biomass
+                   (Min = -5.81586254E-02 Max =  1.99894945E+00)
+                - microzooplankton biomass
+                   (Min = -9.55721519E-02 Max =  5.12176966E-01)
+                - mesozooplankton biomass
+                   (Min = -3.33181134E-01 Max =  1.06498687E+00)
+                - detritus concentration
+                   (Min =  2.35740342E-04 Max =  6.64901045E-01)
+                - particulate organic silica concentration
+                   (Min =  2.52722410E-04 Max =  9.53620078E-01)
+                - phosphate concentration
+                   (Min =  2.11364841E-01 Max =  2.89450700E+00)
+                - dissolved oxygen concentration
+                   (Min =  7.73538043E+01 Max =  2.26975754E+02)
+                - total inorganic carbon
+                   (Min =  2.08570000E+03 Max =  2.08570000E+03)
+                - total alkalinity
+                   (Min =  2.25210000E+03 Max =  2.25210000E+03)
+                - Chlorophyll for Sphy
+                   (Min =  0.00000000E+00 Max =  0.00000000E+00)
+                - Chlorophyll for diatom
+                   (Min =  0.00000000E+00 Max =  0.00000000E+00)
+                - vertical viscosity coefficient
+                   (Min =  1.00643574E-05 Max =  1.68182214E-01)
+                - temperature vertical diffusion coefficient
+                   (Min =  1.00000000E-06 Max =  2.85559250E-01)
+                - salinity vertical diffusion coefficient
+                   (Min =  1.00000000E-06 Max =  2.85559250E-01)
+    GET_NGFLD   - tidal period
+                   (Grid = 01, Min =  2.19720214E+04 Max =  2.38071336E+06)
+    GET_2DFLD   - tidal elevation amplitude
+                   (Grid = 01, Min =  0.00000000E+00 Max =  2.43817188E+00)
+    GET_2DFLD   - tidal elevation phase angle
+                   (Grid = 01, Min =  0.00000000E+00 Max =  6.28316473E+00)
+    GET_2DFLD   - tidal current inclination angle
+                   (Grid = 01, Min =  0.00000000E+00 Max =  6.28318520E+00)
+    GET_2DFLD   - tidal current phase angle
+                   (Grid = 01, Min =  0.00000000E+00 Max =  6.28317876E+00)
+    GET_2DFLD   - maximum tidal current, ellipse major axis
+                   (Grid = 01, Min =  0.00000000E+00 Max =  1.37675310E+00)
+    GET_2DFLD   - minimum tidal current, ellipse minor axis
+                   (Grid = 01, Min = -3.57095757E-01 Max =  2.62872953E-01)
+    GET_2DFLD   - surface u-momentum stress,                       0001-01-01 00:00:00.00
+                   (Grid=01, Rec=0000001, Index=1, File: SCS_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.0000
+                   (Min = -4.53948321E-04 Max =  4.94907785E-05)      regrid = F
+    GET_2DFLD   - surface v-momentum stress,                       0001-01-01 00:00:00.00
+                   (Grid=01, Rec=0000001, Index=1, File: SCS_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.0000
+                   (Min = -6.07824140E-04 Max =  1.08549900E-04)      regrid = F
+    GET_2DFLD   - solar shortwave radiation flux,                  0002-01-01 00:00:00.00
+                   (Grid=01, Rec=0000365, Index=1, File: SCS_frc_swrad2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  1.40141570E-05 Max =  1.84834994E-04)      regrid = F
+    GET_2DFLD   - surface net heat flux,                           0002-01-01 00:00:00.00
+                   (Grid=01, Rec=0000365, Index=1, File: SCS_frc_shf2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -1.23151379E-04 Max =  1.87187961E-05)      regrid = F
+    GET_2DFLD   - sea surface temperature climatology,             0002-01-01 00:00:00.00
+                   (Grid=01, Rec=0000365, Index=1, File: SCS_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  1.25354734E+01 Max =  3.00282439E+01)      regrid = F
+    GET_2DFLD   - surface net heat flux sensitivity to SST,        0002-01-01 00:00:00.00
+                   (Grid=01, Rec=0000365, Index=1, File: SCS_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -1.22410258E-05 Max = -1.22410258E-05)      regrid = F
+    GET_2DFLD   - sea surface salinity climatology,                0001-12-17 00:00:00.00
+                   (Grid=01, Rec=0000012, Index=1, File: SCS_frc_swf2021_ERA5.nc)
+                   (Tmin=         16.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  2.94152741E+01 Max =  3.48144269E+01)      regrid = F
+    GET_NGFLD   - free-surface eastern boundary condition,         0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  2.86476036E-01 Max =  1.13200005E+00)
+    GET_NGFLD   - free-surface southern boundary condition,        0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  4.52000021E-01 Max =  9.34000044E-01)
+    GET_NGFLD   - free-surface northern boundary condition,        0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  2.03000010E-01 Max =  9.36817169E-01)
+    GET_NGFLD   - 2D u-momentum eastern boundary condition,        0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -1.34977239E-01 Max =  1.36271657E-01)
+    GET_NGFLD   - 2D v-momentum eastern boundary condition,        0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -7.58129693E-02 Max =  1.37179758E-01)
+    GET_NGFLD   - 2D u-momentum southern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -6.20707519E-02 Max =  1.46067961E-01)
+    GET_NGFLD   - 2D v-momentum southern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -3.12410588E-01 Max =  9.50271369E-02)
+    GET_NGFLD   - 2D u-momentum northern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -7.22851431E-02 Max =  1.34921895E-01)
+    GET_NGFLD   - 2D v-momentum northern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -1.27939688E-01 Max =  2.19466154E-01)
+    GET_NGFLD   - 3D u-momentum eastern boundary condition,        0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -7.61414482E-01 Max =  1.27379245E+00)
+    GET_NGFLD   - 3D v-momentum eastern boundary condition,        0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -7.09206841E-01 Max =  1.01839812E+00)
+    GET_NGFLD   - 3D u-momentum southern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -4.40687521E-01 Max =  8.37335117E-01)
+    GET_NGFLD   - 3D v-momentum southern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -8.16672488E-01 Max =  8.51482391E-01)
+    GET_NGFLD   - 3D u-momentum northern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -2.10213613E-01 Max =  4.69060095E-01)
+    GET_NGFLD   - 3D v-momentum northern boundary condition,       0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -1.81783106E-01 Max =  8.22820586E-01)
+    GET_NGFLD   - temperature eastern boundary condition,          0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  1.44739604E+00 Max =  3.01279303E+01)
+    GET_NGFLD   - salinity eastern boundary condition,             0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  3.37674961E+01 Max =  3.54151299E+01)
+    GET_NGFLD   - nitrate eastern boundary condition,              0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.29865802E-01 Max =  3.98737809E+01)
+    GET_NGFLD   - ammonium eastern boundary condition,             0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  3.20670491E-05 Max =  2.67746738E-02)
+    GET_NGFLD   - silicate eastern boundary condition,             0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  7.28907915E-01 Max =  1.55090210E+02)
+    GET_NGFLD   - smallphytoplankton eastern boundary condition,   0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.97558604E-06 Max =  6.13743491E-02)
+    GET_NGFLD   - diatom eastern boundary condition,               0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.99830053E-06 Max =  1.98980043E-01)
+    GET_NGFLD   - microzooplankton eastern boundary condition,     0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.96905319E-06 Max =  3.55998723E-04)
+    GET_NGFLD   - mesozooplankton eastern boundary condition,      0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.96905301E-06 Max =  8.48519709E-03)
+    GET_NGFLD   - detritus eastern boundary condition,             0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.34184987E-05 Max =  3.37835890E-02)
+    GET_NGFLD   - particulate organic silica eastern boundary condi0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.04466751E-05 Max =  2.75359925E-02)
+    GET_NGFLD   - phosphate eastern boundary condition,            0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.19576544E-02 Max =  2.84398492E+00)
+    GET_NGFLD   - oxygen eastern boundary condition,               0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  7.93039954E+01 Max =  2.20876316E+02)
+    GET_NGFLD   - TIC eastern boundary condition,                  0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.97120946E+03 Max =  2.40483207E+03)
+    GET_NGFLD   - alkalinity eastern boundary condition,           0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  2.29779134E+03 Max =  2.48673284E+03)
+    GET_NGFLD   - temperature southern boundary condition,         0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  1.65093372E+00 Max =  3.02229485E+01)
+    GET_NGFLD   - salinity southern boundary condition,            0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  2.77140004E+01 Max =  3.50440853E+01)
+    GET_NGFLD   - nitrate southern boundary condition,             0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  8.96965519E-02 Max =  4.14024308E+01)
+    GET_NGFLD   - ammonium southern boundary condition,            0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  3.09608118E-04 Max =  2.44291098E-01)
+    GET_NGFLD   - silicate southern boundary condition,            0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  7.28907915E-01 Max =  1.52249898E+02)
+    GET_NGFLD   - smallphytoplankton southern boundary condition,  0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.98911676E-06 Max =  3.08226534E-01)
+    GET_NGFLD   - diatom southern boundary condition,              0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.99864654E-06 Max =  4.45446988E-01)
+    GET_NGFLD   - microzooplankton southern boundary condition,    0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.98818767E-06 Max =  1.90738157E-01)
+    GET_NGFLD   - mesozooplankton southern boundary condition,     0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.99255717E-06 Max =  3.67933651E-01)
+    GET_NGFLD   - detritus southern boundary condition,            0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.34113489E-04 Max =  2.34049536E-01)
+    GET_NGFLD   - particulate organic silica southern boundary cond0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  3.90583264E-05 Max =  3.08642352E-01)
+    GET_NGFLD   - phosphate southern boundary condition,           0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.42849759E-01 Max =  2.88397780E+00)
+    GET_NGFLD   - oxygen southern boundary condition,              0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.99525762E+01 Max =  2.48393606E+02)
+    GET_NGFLD   - TIC southern boundary condition,                 0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.96391564E+03 Max =  2.40216427E+03)
+    GET_NGFLD   - alkalinity southern boundary condition,          0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  2.30283681E+03 Max =  2.48347355E+03)
+    GET_NGFLD   - temperature northern boundary condition,         0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  2.60273651E+00 Max =  2.32678195E+01)
+    GET_NGFLD   - salinity northern boundary condition,            0002-01-01 00:00:00.00
+                   (Grid= 01, Rec=0000365, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  2.66172127E+01 Max =  3.52097550E+01)
+    GET_NGFLD   - smallphytoplankton northern boundary condition,  0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.98523774E-06 Max =  5.24685359E-01)
+    GET_NGFLD   - diatom northern boundary condition,              0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.85650092E-04 Max =  5.90765120E-01)
+    GET_NGFLD   - microzooplankton northern boundary condition,    0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.98229561E-06 Max =  4.22867222E-01)
+    GET_NGFLD   - mesozooplankton northern boundary condition,     0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  9.99344417E-06 Max =  7.75796198E-01)
+    GET_NGFLD   - oxygen northern boundary condition,              0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.11090264E+02 Max =  2.28021691E+02)
+    GET_NGFLD   - TIC northern boundary condition,                 0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  1.99086053E+03 Max =  2.37903238E+03)
+    GET_NGFLD   - alkalinity northern boundary condition,          0001-12-17 00:00:00.00
+                   (Grid= 01, Rec=0000012, Index=2, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  2.30296128E+03 Max =  2.41521430E+03)
+    GET_2DFLD   - surface u-momentum stress,                       0001-01-01 00:00:00.00
+                   (Grid=02, Rec=0000001, Index=1, File: Dongsha60_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.0000
+                   (Min = -3.61082014E-04 Max = -1.26055676E-04)      regrid = F
+    GET_2DFLD   - surface v-momentum stress,                       0001-01-01 00:00:00.00
+                   (Grid=02, Rec=0000001, Index=1, File: Dongsha60_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.0000
+                   (Min = -3.92282803E-04 Max = -1.48227226E-04)      regrid = F
+    GET_2DFLD   - solar shortwave radiation flux,                  0002-01-01 00:00:00.00
+                   (Grid=02, Rec=0000365, Index=1, File: Dongsha60_frc_swrad2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  2.92959220E-05 Max =  1.62457707E-04)      regrid = F
+    GET_2DFLD   - surface net heat flux,                           0002-01-01 00:00:00.00
+                   (Grid=02, Rec=0000365, Index=1, File: Dongsha60_frc_shf2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -9.01431896E-05 Max =  4.13853978E-06)      regrid = F
+    GET_2DFLD   - sea surface temperature climatology,             0002-01-01 00:00:00.00
+                   (Grid=02, Rec=0000365, Index=1, File: Dongsha60_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min =  2.46402884E+01 Max =  2.81207933E+01)      regrid = F
+    GET_2DFLD   - surface net heat flux sensitivity to SST,        0002-01-01 00:00:00.00
+                   (Grid=02, Rec=0000365, Index=1, File: Dongsha60_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =        365.0000
+                   (Min = -1.22410258E-05 Max = -1.22410258E-05)      regrid = F
+    GET_2DFLD   - sea surface salinity climatology,                0001-12-17 00:00:00.00
+                   (Grid=02, Rec=0000012, Index=1, File: Dongsha60_frc_swf2021_ERA5.nc)
+                   (Tmin=         16.0000 Tmax=        350.0000)      t =        350.0000
+                   (Min =  3.34578887E+01 Max =  3.42473297E+01)      regrid = F
+
+ Basin information for Grid 01:
+
+ Maximum grid stiffness ratios:  rx0 =   7.101449E-01 (Beckmann and Haidvogel)
+                                 rx1 =   1.121611E+01 (Haney)
+
+ Initial basin volumes: TotVolume =  1.1965665229E+16 m3
+                        MinVolume =  1.5795334084E+07 m3
+                        MaxVolume =  5.7298789135E+10 m3
+                          Max/Min =  3.6275769053E+03
+
+ Basin information for Grid 02:
+
+ Maximum grid stiffness ratios:  rx0 =   2.153528E-02 (Beckmann and Haidvogel)
+                                 rx1 =   3.597199E-01 (Haney)
+
+ Initial basin volumes: TotVolume =  6.3141791628E+14 m3
+                        MinVolume =  1.9029096827E+06 m3
+                        MaxVolume =  2.1215544763E+09 m3
+                          Max/Min =  1.1149002475E+03
+
+ NL ROMS/TOMS: started time-stepping: (Grid: 01 TimeSteps: 00000001 - 00000020)
+ NL ROMS/TOMS: started time-stepping: (Grid: 02 TimeSteps: 00000001 - 00000100)
+
+    GET_2DFLD   - surface u-momentum stress,                       0001-01-01 06:00:00.00
+                   (Grid=01, Rec=0000002, Index=2, File: SCS_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.2500
+                   (Min = -3.71351194E-04 Max =  7.01019581E-05)      regrid = F
+    GET_2DFLD   - surface v-momentum stress,                       0001-01-01 06:00:00.00
+                   (Grid=01, Rec=0000002, Index=2, File: SCS_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.2500
+                   (Min = -8.18180316E-04 Max =  1.23983510E-04)      regrid = F
+    GET_2DFLD   - solar shortwave radiation flux,                  0001-01-02 00:00:00.00
+                   (Grid=01, Rec=0000001, Index=2, File: SCS_frc_swrad2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  7.28926249E-06 Max =  1.93589914E-04)      regrid = F
+    GET_2DFLD   - surface net heat flux,                           0001-01-02 00:00:00.00
+                   (Grid=01, Rec=0000001, Index=2, File: SCS_frc_shf2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -1.42663978E-04 Max =  2.58251519E-05)      regrid = F
+    GET_2DFLD   - sea surface temperature climatology,             0001-01-02 00:00:00.00
+                   (Grid=01, Rec=0000001, Index=2, File: SCS_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  1.02948972E+01 Max =  3.02289758E+01)      regrid = F
+    GET_2DFLD   - surface net heat flux sensitivity to SST,        0001-01-02 00:00:00.00
+                   (Grid=01, Rec=0000001, Index=2, File: SCS_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -1.22410258E-05 Max = -1.22410258E-05)      regrid = F
+    GET_2DFLD   - sea surface salinity climatology,                0001-01-17 00:00:00.00
+                   (Grid=01, Rec=0000001, Index=2, File: SCS_frc_swf2021_ERA5.nc)
+                   (Tmin=         16.0000 Tmax=        350.0000)      t =         16.0000
+                   (Min =  3.11378201E+01 Max =  3.48657385E+01)      regrid = F
+    GET_NGFLD   - free-surface eastern boundary condition,         0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  3.09098320E-01 Max =  1.18446648E+00)
+    GET_NGFLD   - free-surface southern boundary condition,        0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  6.05168728E-01 Max =  9.67834143E-01)
+    GET_NGFLD   - free-surface northern boundary condition,        0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  2.99480941E-01 Max =  1.13379005E+00)
+    GET_NGFLD   - 2D u-momentum eastern boundary condition,        0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -7.18963505E-02 Max =  2.30903276E-01)
+    GET_NGFLD   - 2D v-momentum eastern boundary condition,        0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -4.11197387E-02 Max =  3.60899836E-01)
+    GET_NGFLD   - 2D u-momentum southern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -7.92756647E-02 Max =  1.54939800E-01)
+    GET_NGFLD   - 2D v-momentum southern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -2.75633393E-01 Max =  1.00318657E-01)
+    GET_NGFLD   - 2D u-momentum northern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -7.60798916E-02 Max =  1.94859666E-01)
+    GET_NGFLD   - 2D v-momentum northern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -3.18387973E-01 Max =  5.58792764E-01)
+    GET_NGFLD   - 3D u-momentum eastern boundary condition,        0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -7.29008712E-01 Max =  1.25819250E+00)
+    GET_NGFLD   - 3D v-momentum eastern boundary condition,        0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -5.51817609E-01 Max =  9.47073981E-01)
+    GET_NGFLD   - 3D u-momentum southern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -4.24721906E-01 Max =  9.00287575E-01)
+    GET_NGFLD   - 3D v-momentum southern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -8.22074270E-01 Max =  6.78177594E-01)
+    GET_NGFLD   - 3D u-momentum northern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -2.52013456E-01 Max =  5.75907752E-01)
+    GET_NGFLD   - 3D v-momentum northern boundary condition,       0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -3.58230283E-01 Max =  8.68226050E-01)
+    GET_NGFLD   - temperature eastern boundary condition,          0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  1.47903791E+00 Max =  3.00269523E+01)
+    GET_NGFLD   - salinity eastern boundary condition,             0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  3.38198695E+01 Max =  3.56491916E+01)
+    GET_NGFLD   - nitrate eastern boundary condition,              0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.58023080E-01 Max =  4.02874189E+01)
+    GET_NGFLD   - ammonium eastern boundary condition,             0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  2.25043706E-05 Max =  5.36594677E-02)
+    GET_NGFLD   - silicate eastern boundary condition,             0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.28387238E+00 Max =  1.52753677E+02)
+    GET_NGFLD   - smallphytoplankton eastern boundary condition,   0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.97805225E-06 Max =  1.67701209E-01)
+    GET_NGFLD   - diatom eastern boundary condition,               0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.99797260E-06 Max =  2.41447376E-01)
+    GET_NGFLD   - microzooplankton eastern boundary condition,     0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.97345215E-06 Max =  2.74500998E-03)
+    GET_NGFLD   - mesozooplankton eastern boundary condition,      0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.97340979E-06 Max =  3.67593199E-02)
+    GET_NGFLD   - detritus eastern boundary condition,             0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.00346204E-05 Max =  7.12917200E-02)
+    GET_NGFLD   - particulate organic silica eastern boundary condi0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.98210733E-06 Max =  4.99168277E-02)
+    GET_NGFLD   - phosphate eastern boundary condition,            0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.61141389E-02 Max =  2.86949939E+00)
+    GET_NGFLD   - oxygen eastern boundary condition,               0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  7.46485762E+01 Max =  2.23685070E+02)
+    GET_NGFLD   - TIC eastern boundary condition,                  0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.97141888E+03 Max =  2.40539150E+03)
+    GET_NGFLD   - alkalinity eastern boundary condition,           0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  2.29479607E+03 Max =  2.48374810E+03)
+    GET_NGFLD   - temperature southern boundary condition,         0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  1.52624912E+00 Max =  2.99904078E+01)
+    GET_NGFLD   - salinity southern boundary condition,            0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  2.85364459E+01 Max =  3.58243054E+01)
+    GET_NGFLD   - nitrate southern boundary condition,             0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  8.56799599E-02 Max =  4.04190530E+01)
+    GET_NGFLD   - ammonium southern boundary condition,            0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  6.08067092E-04 Max =  2.55328969E-01)
+    GET_NGFLD   - silicate southern boundary condition,            0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.88371446E+00 Max =  1.51207982E+02)
+    GET_NGFLD   - smallphytoplankton southern boundary condition,  0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.98939472E-06 Max =  3.02835603E-01)
+    GET_NGFLD   - diatom southern boundary condition,              0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.99860636E-06 Max =  4.10692188E-01)
+    GET_NGFLD   - microzooplankton southern boundary condition,    0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.98961086E-06 Max =  1.06565140E-01)
+    GET_NGFLD   - mesozooplankton southern boundary condition,     0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.99257984E-06 Max =  2.18559147E-01)
+    GET_NGFLD   - detritus southern boundary condition,            0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  8.97221187E-05 Max =  2.16063083E-01)
+    GET_NGFLD   - particulate organic silica southern boundary cond0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.48082479E-05 Max =  3.10904528E-01)
+    GET_NGFLD   - phosphate southern boundary condition,           0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.56693257E-01 Max =  2.82851387E+00)
+    GET_NGFLD   - oxygen southern boundary condition,              0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.64113296E+01 Max =  2.33290076E+02)
+    GET_NGFLD   - TIC southern boundary condition,                 0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.94418959E+03 Max =  2.39393814E+03)
+    GET_NGFLD   - alkalinity southern boundary condition,          0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  2.29839674E+03 Max =  2.48376719E+03)
+    GET_NGFLD   - temperature northern boundary condition,         0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  2.64141421E+00 Max =  2.32040985E+01)
+    GET_NGFLD   - salinity northern boundary condition,            0001-01-02 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  2.64651764E+01 Max =  3.49566396E+01)
+    GET_NGFLD   - smallphytoplankton northern boundary condition,  0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.99244154E-06 Max =  2.44568783E-01)
+    GET_NGFLD   - diatom northern boundary condition,              0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.85877832E-05 Max =  3.09098625E-01)
+    GET_NGFLD   - microzooplankton northern boundary condition,    0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.98160942E-06 Max =  1.57115960E-01)
+    GET_NGFLD   - mesozooplankton northern boundary condition,     0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.99324490E-06 Max =  1.99456722E-01)
+    GET_NGFLD   - oxygen northern boundary condition,              0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  9.39804871E+01 Max =  2.42577876E+02)
+    GET_NGFLD   - TIC northern boundary condition,                 0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  1.99537464E+03 Max =  2.38673961E+03)
+    GET_NGFLD   - alkalinity northern boundary condition,          0001-01-16 00:00:00.00
+                   (Grid= 01, Rec=0000001, Index=1, File: SCS_bio_bry2006.nc)
+                   (Tmin=         15.0000 Tmax=        350.0000)      t =         15.0000
+                   (Min =  2.30652072E+03 Max =  2.43176053E+03)
+
+ TIME-STEP YYYY-MM-DD hh:mm:ss.ss  KINETIC_ENRG   POTEN_ENRG    TOTAL_ENRG    NET_VOLUME  Grid
+                     C => (i,j,k)       Cu            Cv            Cw         Max Speed
+
+         0 0001-01-01 00:00:00.00  1.013913E-02  1.677015E+04  1.677016E+04  1.201877E+16  01
+                     (260,216,25)  1.103856E-02  1.995468E-02  0.000000E+00  1.996252E+00
+      DEF_AVG     - creating  average      file, Grid 01: output/SCS_avg_0001.nc
+    GET_2DFLD   - surface u-momentum stress,                       0001-01-01 06:00:00.00
+                   (Grid=02, Rec=0000002, Index=2, File: Dongsha60_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.2500
+                   (Min = -2.80056155E-04 Max = -6.94267341E-05)      regrid = F
+    GET_2DFLD   - surface v-momentum stress,                       0001-01-01 06:00:00.00
+                   (Grid=02, Rec=0000002, Index=2, File: Dongsha60_frc_wind2021_CCMP6hourly.nc)
+                   (Tmin=          0.0000 Tmax=        365.0000)      t =          0.2500
+                   (Min = -3.89325144E-04 Max = -1.57090452E-04)      regrid = F
+    GET_2DFLD   - solar shortwave radiation flux,                  0001-01-02 00:00:00.00
+                   (Grid=02, Rec=0000001, Index=2, File: Dongsha60_frc_swrad2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  4.83209103E-05 Max =  1.45775579E-04)      regrid = F
+    GET_2DFLD   - surface net heat flux,                           0001-01-02 00:00:00.00
+                   (Grid=02, Rec=0000001, Index=2, File: Dongsha60_frc_shf2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -1.25886400E-04 Max = -3.43398864E-05)      regrid = F
+    GET_2DFLD   - sea surface temperature climatology,             0001-01-02 00:00:00.00
+                   (Grid=02, Rec=0000001, Index=2, File: Dongsha60_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min =  2.41733751E+01 Max =  2.75681830E+01)      regrid = F
+    GET_2DFLD   - surface net heat flux sensitivity to SST,        0001-01-02 00:00:00.00
+                   (Grid=02, Rec=0000001, Index=2, File: Dongsha60_frc_dQdSST2021_ERA5.nc)
+                   (Tmin=          1.0000 Tmax=        365.0000)      t =          1.0000
+                   (Min = -1.22410258E-05 Max = -1.22410258E-05)      regrid = F
+    GET_2DFLD   - sea surface salinity climatology,                0001-01-17 00:00:00.00
+                   (Grid=02, Rec=0000001, Index=2, File: Dongsha60_frc_swf2021_ERA5.nc)
+                   (Tmin=         16.0000 Tmax=        350.0000)      t =         16.0000
+                   (Min =  3.34961394E+01 Max =  3.43006160E+01)      regrid = F
+         0 0001-01-01 00:00:00.00  1.705667E-03  1.805652E+04  1.805653E+04  6.315183E+14  02
+                     (185,213,34)  9.561791E-03  3.602575E-03  0.000000E+00  8.935037E-01
+      DEF_AVG     - creating  average      file, Grid 02: output/Dongsha60_avg_0001.nc
+        10 0001-01-01 00:16:40.00  1.019161E-02  1.683799E+04  1.683800E+04  1.197029E+16  01
+                     (351,326,34)  2.740108E-03  4.185057E-04  8.686300E-01  1.999402E+00
+      WRT_AVG     - wrote averaged    fields             in record = 0000001               01
+        50 0001-01-01 00:16:40.00  1.720676E-03  1.805659E+04  1.805659E+04  6.315206E+14  02
+                     (185,213,34)  1.000070E-02  3.933059E-03  1.005072E-03  9.410394E-01
+      WRT_AVG     - wrote averaged    fields             in record = 0000001               02
+        20 0001-01-01 00:33:20.00  1.020990E-02  1.683794E+04  1.683795E+04  1.197027E+16  01
+                     (338,306,34)  2.770982E-03  8.670642E-04  1.594636E+00  2.002686E+00
+      WRT_AVG     - wrote averaged    fields             in record = 0000002               01
+       100 0001-01-01 00:33:20.00  1.728452E-03  1.805664E+04  1.805665E+04  6.315227E+14  02
+                     (182,209,34)  9.431096E-03  3.970664E-03  1.129420E-03  9.320312E-01
+      WRT_AVG     - wrote averaged    fields             in record = 0000002               02
+
+ Elapsed CPU time (seconds):
+
+ Node   #  0 CPU:      24.193
+ Node   # 12 CPU:      26.178
+ Node   #  4 CPU:      26.228
+ Node   #  8 CPU:      26.230
+ Node   #  7 CPU:      26.260
+ Node   # 10 CPU:      26.232
+ Node   # 14 CPU:      26.197
+ Node   #  2 CPU:      26.253
+ Node   #  6 CPU:      26.243
+ Node   #  9 CPU:      26.222
+ Node   # 13 CPU:      26.197
+ Node   #  1 CPU:      26.253
+ Node   #  5 CPU:      26.231
+ Node   # 15 CPU:      26.220
+ Node   #  3 CPU:      26.258
+ Node   # 11 CPU:      26.262
+ Node   # 26 CPU:      26.068
+ Node   # 18 CPU:      26.124
+ Node   # 39 CPU:      26.279
+ Node   # 58 CPU:      26.252
+ Node   # 30 CPU:      25.975
+ Node   # 35 CPU:      26.240
+ Node   # 50 CPU:      26.270
+ Node   # 22 CPU:      26.091
+ Node   # 43 CPU:      26.154
+ Node   # 54 CPU:      26.265
+ Node   # 20 CPU:      26.058
+ Node   # 47 CPU:      26.207
+ Node   # 62 CPU:      26.183
+ Node   # 24 CPU:      26.117
+ Node   # 36 CPU:      26.240
+ Node   # 60 CPU:      26.227
+ Node   # 16 CPU:      25.952
+ Node   # 44 CPU:      26.199
+ Node   # 56 CPU:      26.262
+ Node   # 28 CPU:      26.110
+ Node   # 32 CPU:      26.158
+ Node   # 52 CPU:      26.240
+ Node   # 27 CPU:      26.159
+ Node   # 40 CPU:      26.254
+ Node   # 48 CPU:      26.207
+ Node   # 25 CPU:      26.128
+ Node   # 46 CPU:      26.186
+ Node   # 49 CPU:      26.238
+ Node   # 19 CPU:      26.101
+ Node   # 42 CPU:      26.228
+ Node   # 53 CPU:      26.260
+ Node   # 21 CPU:      26.069
+ Node   # 34 CPU:      26.267
+ Node   # 61 CPU:      26.190
+ Node   # 29 CPU:      25.946
+ Node   # 38 CPU:      26.214
+ Node   # 57 CPU:      26.243
+ Node   # 17 CPU:      26.179
+ Node   # 45 CPU:      26.193
+ Node   # 51 CPU:      26.272
+ Node   # 31 CPU:      26.016
+ Node   # 37 CPU:      26.250
+ Node   # 59 CPU:      26.271
+ Node   # 23 CPU:      26.117
+ Node   # 33 CPU:      26.261
+ Node   # 63 CPU:      26.401
+ Node   # 41 CPU:      26.261
+ Node   # 55 CPU:      26.287
+ Total:              1674.527
+
+ ROMS/TOMS - Output NetCDF summary for Grid 01:
+             number of time records written in AVERAGE file = 00000002
+
+ ROMS/TOMS - Output NetCDF summary for Grid 02:
+             number of time records written in AVERAGE file = 00000002
+
+ Analytical header files used:
+
+     ROMS/Functionals/ana_btflux.h
+     ROMS/Functionals/ana_stflux.h
+
+ Biology model header files used:
+
+     ROMS/Nonlinear/Biology/bio_UMAINE15.h
+
+ ROMS/TOMS: DONE... Thursday - August 13, 2026 - 10:56:12 AM

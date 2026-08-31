@@ -1,0 +1,73 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LANGUAGE = (unset),
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C.UTF-8",
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the standard locale ("C").
+makefile:235: INCLUDING FILE Build/make_macros.mk WHICH CONTAINS APPLICATION-DEPENDENT MAKE DEFINITIONS
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+svnversion: warning: cannot set LC_CTYPE locale
+svnversion: warning: environment variable LC_ALL is C.UTF-8
+svnversion: warning: please check that your locale name is correct
+./ROMS/Bin/sfmakedepend --cpp --fext=f90 --file=- --objdir=Build -DROMS_HEADER="bye24bio15.h" -I ROMS/Include -I ROMS/Nonlinear -I ROMS/Nonlinear/Biology -I ROMS/Nonlinear/Sediment -I ROMS/Utility -I ROMS/Drivers -I ROMS/Functionals -I Master -I Compilers --silent --moddir Build  ROMS/Nonlinear/step3d_t.F ROMS/Nonlinear/interp_floats.F ROMS/Nonlinear/obc_adjust.F ROMS/Nonlinear/main2d.F ROMS/Nonlinear/step_floats.F ROMS/Nonlinear/conv_3d.F ROMS/Nonlinear/lmd_bkpp.F ROMS/Nonlinear/lmd_skpp.F ROMS/Nonlinear/step3d_uv_org.F ROMS/Nonlinear/uv3dmix.F ROMS/Nonlinear/zetabc.F ROMS/Nonlinear/bc_bry2d.F ROMS/Nonlinear/nesting.F ROMS/Nonlinear/wvelocity.F ROMS/Nonlinear/u2dbc_im.F ROMS/Nonlinear/bc_2d.F ROMS/Nonlinear/conv_2d.F ROMS/Nonlinear/lmd_vmix.F ROMS/Nonlinear/v2dbc_im.F ROMS/Nonlinear/frc_adjust.F ROMS/Nonlinear/prsgrd.F ROMS/Nonlinear/conv_bry2d.F ROMS/Nonlinear/main3d.F ROMS/Nonlinear/set_depth.F ROMS/Nonlinear/tkebc_im.F ROMS/Nonlinear/v3dbc_im.F ROMS/Nonlinear/exchange_3d.F ROMS/Nonlinear/my25_corstep.F ROMS/Nonlinear/gls_prestep.F ROMS/Nonlinear/bc_bry3d.F ROMS/Nonlinear/hmixing.F ROMS/Nonlinear/u3dbc_im.F ROMS/Nonlinear/bbl.F ROMS/Nonlinear/step2d.F ROMS/Nonlinear/output.F ROMS/Nonlinear/diag.F ROMS/Nonlinear/t3dbc_im.F ROMS/Nonlinear/omega.F ROMS/Nonlinear/wetdry.F ROMS/Nonlinear/set_massflux.F ROMS/Nonlinear/bvf_mix.F ROMS/Nonlinear/set_tides.F ROMS/Nonlinear/step3d_uv.F ROMS/Nonlinear/conv_bry3d.F ROMS/Nonlinear/initial.F ROMS/Nonlinear/get_data.F ROMS/Nonlinear/obc_volcons.F ROMS/Nonlinear/rho_eos.F ROMS/Nonlinear/set_zeta.F ROMS/Nonlinear/t3dmix.F ROMS/Nonlinear/get_idata.F ROMS/Nonlinear/radiation_stress.F ROMS/Nonlinear/set_avg.F ROMS/Nonlinear/forcing.F ROMS/Nonlinear/bulk_flux.F ROMS/Nonlinear/rhs3d.F ROMS/Nonlinear/set_data.F ROMS/Nonlinear/lmd_swfrac.F ROMS/Nonlinear/pre_step3d.F ROMS/Nonlinear/exchange_2d.F ROMS/Nonlinear/my25_prestep.F ROMS/Nonlinear/ini_fields.F ROMS/Nonlinear/vwalk_floats.F ROMS/Nonlinear/mpdata_adiff.F ROMS/Nonlinear/gls_corstep.F ROMS/Nonlinear/bc_3d.F ROMS/Nonlinear/set_vbc.F ROMS/Nonlinear/Biology/biology.F ROMS/Nonlinear/Biology/biology_floats.F ROMS/Nonlinear/Sediment/sediment.F ROMS/Nonlinear/Sediment/sed_bedload.F ROMS/Nonlinear/Sediment/sed_settling.F ROMS/Nonlinear/Sediment/sed_surface.F ROMS/Nonlinear/Sediment/sed_fluxes.F ROMS/Nonlinear/Sediment/sed_bed.F ROMS/Functionals/analytical.F ROMS/Utility/convolve.F ROMS/Utility/nf_fread2d.F ROMS/Utility/obs_depth.F ROMS/Utility/checkerror.F ROMS/Utility/dotproduct.F ROMS/Utility/set_2dfldr.F ROMS/Utility/normalization.F ROMS/Utility/get_nudgcoef.F ROMS/Utility/nf_fwrite2d_bry.F ROMS/Utility/get_3dfld.F ROMS/Utility/wpoints.F ROMS/Utility/congrad.F ROMS/Utility/wrt_hessian.F ROMS/Utility/get_2dfld.F ROMS/Utility/read_fltpar.F ROMS/Utility/read_sedpar.F ROMS/Utility/nf_fwrite3d_bry.F ROMS/Utility/round.F ROMS/Utility/nf_fwrite3d.F ROMS/Utility/regrid.F ROMS/Utility/def_norm.F ROMS/Utility/def_lanczos.F ROMS/Utility/state_scale.F ROMS/Utility/wrt_info.F ROMS/Utility/extract_sta.F ROMS/Utility/read_asspar.F ROMS/Utility/posterior.F ROMS/Utility/nf_fread3d_bry.F ROMS/Utility/wrt_diags.F ROMS/Utility/obs_k2z.F ROMS/Utility/nf_fread4d.F ROMS/Utility/sum_grad.F ROMS/Utility/def_hessian.F ROMS/Utility/checkadj.F ROMS/Utility/obs_cost.F ROMS/Utility/nf_fwrite2d.F ROMS/Utility/state_initialize.F ROMS/Utility/get_2dfldr.F ROMS/Utility/obs_read.F ROMS/Utility/def_ini.F ROMS/Utility/zeta_balance.F ROMS/Utility/ini_lanczos.F ROMS/Utility/def_mod.F ROMS/Utility/ludcmp.F ROMS/Utility/read_biopar.F ROMS/Utility/stats_modobs.F ROMS/Utility/set_3dfld.F ROMS/Utility/read_phypar.F ROMS/Utility/def_quick.F ROMS/Utility/inner2state.F ROMS/Utility/mp_exchange.F ROMS/Utility/frc_weak.F ROMS/Utility/def_dim.F ROMS/Utility/wrt_floats.F ROMS/Utility/nrutil.F ROMS/Utility/get_ngfld.F ROMS/Utility/state_addition.F ROMS/Utility/wrt_his.F ROMS/Utility/nf_fread3d.F ROMS/Utility/def_info.F ROMS/Utility/def_tides.F ROMS/Utility/read_fltbiopar.F ROMS/Utility/def_dai.F ROMS/Utility/def_diags.F ROMS/Utility/extract_obs.F ROMS/Utility/wrt_rst.F ROMS/Utility/metrics.F ROMS/Utility/set_ngfldr.F ROMS/Utility/get_3dfldr.F ROMS/Utility/rpcg_lanczos.F ROMS/Utility/inp_par.F ROMS/Utility/set_ngfld.F ROMS/Utility/def_station.F ROMS/Utility/obs_initial.F ROMS/Utility/wrt_evolved.F ROMS/Utility/set_diags.F ROMS/Utility/wrt_impulse.F ROMS/Utility/set_3dfldr.F ROMS/Utility/read_couplepar.F ROMS/Utility/uv_rotate.F ROMS/Utility/nf_fwrite4d.F ROMS/Utility/wrt_quick.F ROMS/Utility/grid_coords.F ROMS/Utility/wrt_station.F ROMS/Utility/strings.F ROMS/Utility/ran_state.F ROMS/Utility/get_gst.F ROMS/Utility/lubksb.F ROMS/Utility/erf.F ROMS/Utility/cgradient.F ROMS/Utility/state_product.F ROMS/Utility/def_floats.F ROMS/Utility/set_2dfld.F ROMS/Utility/def_his.F ROMS/Utility/lbc.F ROMS/Utility/set_contact.F ROMS/Utility/vorticity.F ROMS/Utility/state_copy.F ROMS/Utility/def_avg.F ROMS/Utility/back_cost.F ROMS/Utility/mp_routines.F ROMS/Utility/set_scoord.F ROMS/Utility/white_noise.F ROMS/Utility/random_ic.F ROMS/Utility/wrt_ini.F ROMS/Utility/posterior_var.F ROMS/Utility/wrt_avg.F ROMS/Utility/dateclock.F ROMS/Utility/comp_Jb0.F ROMS/Utility/wrt_error.F ROMS/Utility/time_corr.F ROMS/Utility/inquire.F ROMS/Utility/def_var.F ROMS/Utility/read_stapar.F ROMS/Utility/def_impulse.F ROMS/Utility/get_varcoords.F ROMS/Utility/set_masks.F ROMS/Utility/packing.F ROMS/Utility/get_ngfldr.F ROMS/Utility/ini_adjust.F ROMS/Utility/set_weights.F ROMS/Utility/wrt_gst.F ROMS/Utility/ini_hmixcoef.F ROMS/Utility/get_bounds.F ROMS/Utility/get_cycle.F ROMS/Utility/get_grid.F ROMS/Utility/obs_write.F ROMS/Utility/close_io.F ROMS/Utility/shapiro.F ROMS/Utility/checkvars.F ROMS/Utility/get_state.F ROMS/Utility/stiffness.F ROMS/Utility/interpolate.F ROMS/Utility/sum_imp.F ROMS/Utility/checkdefs.F ROMS/Utility/wrt_aug_imp.F ROMS/Utility/gasdev.F ROMS/Utility/timers.F ROMS/Utility/check_multifile.F ROMS/Utility/ran1.F ROMS/Utility/def_rst.F ROMS/Utility/sqlq.F ROMS/Utility/ntimestep.F ROMS/Utility/lanc_resid.F ROMS/Utility/array_modes.F ROMS/Utility/cost_grad.F ROMS/Utility/wrt_tides.F ROMS/Utility/def_error.F ROMS/Utility/wrt_dai.F ROMS/Utility/rep_matrix.F ROMS/Utility/get_wetdry.F ROMS/Utility/abort.F ROMS/Utility/state_dotprod.F ROMS/Utility/distribute.F ROMS/Utility/def_gst.F ROMS/Utility/nf_fread2d_bry.F ROMS/Modules/mod_mixing.F ROMS/Modules/mod_sedbed.F ROMS/Modules/mod_storage.F ROMS/Modules/mod_sources.F ROMS/Modules/mod_scalars.F ROMS/Modules/mod_arrays.F ROMS/Modules/mod_eclight.F ROMS/Modules/mod_strings.F ROMS/Modules/mod_sediment.F ROMS/Modules/mod_grid.F ROMS/Modules/mod_boundary.F ROMS/Modules/mod_tides.F ROMS/Modules/mod_parallel.F ROMS/Modules/mod_ocean.F ROMS/Modules/mod_ncparam.F ROMS/Modules/mod_nesting.F ROMS/Modules/mod_average.F ROMS/Modules/mod_forces.F ROMS/Modules/mod_iounits.F ROMS/Modules/mod_behavior.F ROMS/Modules/mod_fourdvar.F ROMS/Modules/mod_kinds.F ROMS/Modules/mod_stepping.F ROMS/Modules/mod_biology.F ROMS/Modules/mod_diags.F ROMS/Modules/mod_param.F ROMS/Modules/mod_coupler.F ROMS/Modules/mod_netcdf.F ROMS/Modules/mod_bbl.F ROMS/Modules/mod_eoscoef.F ROMS/Modules/mod_clima.F ROMS/Modules/mod_floats.F ROMS/Modules/mod_coupling.F Master/roms_import.F Master/propagator.F Master/master.F Master/roms_export.F Master/ocean_coupler.F Master/esmf_roms.F Master/ocean_control.F > Build/MakeDepend
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LANGUAGE = (unset),
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C.UTF-8",
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the standard locale ("C").
+cp -p /public/home/pengwenlei/make_macros.mk Build
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LANGUAGE = (unset),
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C.UTF-8",
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the standard locale ("C").
+makefile:235: INCLUDING FILE Build/make_macros.mk WHICH CONTAINS APPLICATION-DEPENDENT MAKE DEFINITIONS
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+svnversion: warning: cannot set LC_CTYPE locale
+svnversion: warning: environment variable LC_ALL is C.UTF-8
+svnversion: warning: please check that your locale name is correct
+/usr/bin/cpp -P -traditional -DMPI -DLINUX -DX86_64 -DIFORT -D'ROOT_DIR="/public/home/pengwenlei/DYH_program/SJTU_MCC2026_final/ROMS_opt_v468"' -DBYE24BIO15 -D'HEADER="bye24bio15.h"' -D'ROMS_HEADER="bye24bio15.h"' -DNestedGrids= -D'ANALYTICAL_DIR="/public/home/pengwenlei/DYH_program/SJTU_MCC2026_final/ROMS_opt_v468/ROMS/Functionals"' -D'SVN_REV="Unversioned directory"' -IROMS/Include -IROMS/Nonlinear -IROMS/Nonlinear/Biology -IROMS/Nonlinear/Sediment -IROMS/Utility -IROMS/Drivers -IROMS/Functionals -IMaster -ICompilers -D'HEADER_DIR="/public/home/pengwenlei/DYH_program/SJTU_MCC2026_final/ROMS_opt_v468/ROMS/Include"'  ROMS/Nonlinear/gls_corstep.F > Build/gls_corstep.f90
+rm -f -r /public/home/pengwenlei/make_macros.mk
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+ROMS/Bin/cpp_clean Build/gls_corstep.f90
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LANGUAGE = (unset),
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C.UTF-8",
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the standard locale ("C").
+cd Build; /opt/hpc/software/mpi/hpcx/v2.7.4/intel-2017.5.239/bin/mpif90 -c -fp-model precise -O3 -unroll=0 -qno-opt-dynamic-align -falign-loops=32 -qopt-calloc   gls_corstep.f90
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+ifort: command line warning #10006: ignoring unknown option '-qopt-calloc'
+cd Build; /opt/hpc/software/mpi/hpcx/v2.7.4/intel-2017.5.239/bin/mpif90 -c -fp-model precise -O3 -unroll=0 -qno-opt-dynamic-align -falign-loops=32 -qopt-calloc   main3d.f90
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+ifort: command line warning #10006: ignoring unknown option '-qopt-calloc'
+ar r Build/libNLM.a Build/step3d_t.o Build/interp_floats.o Build/obc_adjust.o Build/main2d.o Build/step_floats.o Build/conv_3d.o Build/lmd_bkpp.o Build/lmd_skpp.o Build/step3d_uv_org.o Build/uv3dmix.o Build/zetabc.o Build/bc_bry2d.o Build/nesting.o Build/wvelocity.o Build/u2dbc_im.o Build/bc_2d.o Build/conv_2d.o Build/lmd_vmix.o Build/v2dbc_im.o Build/frc_adjust.o Build/prsgrd.o Build/conv_bry2d.o Build/main3d.o Build/set_depth.o Build/tkebc_im.o Build/v3dbc_im.o Build/exchange_3d.o Build/my25_corstep.o Build/gls_prestep.o Build/bc_bry3d.o Build/hmixing.o Build/u3dbc_im.o Build/bbl.o Build/step2d.o Build/output.o Build/diag.o Build/t3dbc_im.o Build/omega.o Build/wetdry.o Build/set_massflux.o Build/bvf_mix.o Build/set_tides.o Build/step3d_uv.o Build/conv_bry3d.o Build/initial.o Build/get_data.o Build/obc_volcons.o Build/rho_eos.o Build/set_zeta.o Build/t3dmix.o Build/get_idata.o Build/radiation_stress.o Build/set_avg.o Build/forcing.o Build/bulk_flux.o Build/rhs3d.o Build/set_data.o Build/lmd_swfrac.o Build/pre_step3d.o Build/exchange_2d.o Build/my25_prestep.o Build/ini_fields.o Build/vwalk_floats.o Build/mpdata_adiff.o Build/gls_corstep.o Build/bc_3d.o Build/set_vbc.o
+ranlib Build/libNLM.a
+/opt/hpc/software/mpi/hpcx/v2.7.4/intel-2017.5.239/bin/mpif90 -fp-model precise -O3 -unroll=0 -qno-opt-dynamic-align -falign-loops=32 -qopt-calloc    Build/roms_import.o Build/propagator.o Build/master.o Build/roms_export.o Build/ocean_coupler.o Build/esmf_roms.o Build/ocean_control.o -o oceanM Build/libUTIL.a Build/libNLM.a Build/libNLM_bio.a Build/libNLM_sed.a Build/libANA.a Build/libUTIL.a Build/libMODS.a -L/public/software/mathlib/netcdf/4.4.1/intel/lib -lnetcdf -lnetcdff
+ifort: command line warning #10006: ignoring unknown option '-qopt-calloc'
