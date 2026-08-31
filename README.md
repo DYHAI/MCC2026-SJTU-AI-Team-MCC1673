@@ -1,8 +1,24 @@
 # 12-MCC20261673 — MCC2026 决赛 ROMS_CoSiNE（v469）
 
+> 🏆 **MCC2026 全国决赛第 9 名（共 24 队）**
+
 队伍：**12-MCC20261673**（抽签序号 12，队伍编号 MCC20261673）
 代码版本：**ROMS_opt_v469**（父版 v468）
 正式成绩：**35:27.98**（Job 119102348），vali 全部 RMSE=0 ✅
+
+---
+
+## 全国决赛成绩
+
+本次 **MCC2026 全国决赛** 共 24 支队伍，本队（**12-MCC20261673 / MCC1673**）最终获得 **第 9 名**。
+
+<p align="center">
+  <img src="images/final-ranking-9-of-24.jpg" width="72%" alt="全国决赛排名（9/24）" />
+</p>
+
+<p align="center">
+  <img src="images/final-certificate.jpg" width="42%" alt="获奖证书" />
+</p>
 
 ---
 
@@ -133,6 +149,8 @@ python /public/home/pengwenlei/DYH_program/SJTU_MCC2026_final/scripts/vali_run.p
 ---
 
 ## 七、成绩记录
+
+全国决赛：**第 9 名 / 24 队**（详见上文「全国决赛成绩」）
 
 | 项目 | 数值 |
 |------|------|
